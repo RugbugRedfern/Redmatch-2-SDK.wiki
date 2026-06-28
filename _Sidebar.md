@@ -1,4 +1,3 @@
 Redmatch 2 Custom Map SDK Documentation
 
-[Home](Home)
-[Introduction](Introduction)
+Just starting out? Look here: [Introduction](Introduction)
