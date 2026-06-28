@@ -68,7 +68,7 @@ If an "API Update Required" popup is displayed, press "I Made a Backup. Go Ahead
 [![StepB3](images/Map-Creation-Guide/StepB4_02.png)](images/Map-Creation-Guide/StepB4_02.png)
 
 > [!NOTE]
-> *You don't need to restart Redmatch 2 to test changes in your map! After making a change and saving the scene, simply save the map and press F4 (or go Redmatch 2 > Build Map). The game will automatically reload the map with your changes.*
+> You don't need to restart Redmatch 2 to test changes in your map! After making a change and saving the scene, simply save the map and press F4 (or go Redmatch 2 > Build Map). The game will automatically reload the map with your changes.
 
 That is all for this section of the guide, congratulations! You can have a look at the different GameObjects in the scene to see what they can do. Go to "Assets/Redmatch 2 Custom Map SDK/Toolkit" to see everything custom map related that you can use, and experiment with different setups to see what happens. You can also go to "Tools > ProBuilder > ProBuilder Window" to open and use ProBuilder, a very useful modeling tool for creating map geometry quickly and easily. Good luck, and have fun!
 
