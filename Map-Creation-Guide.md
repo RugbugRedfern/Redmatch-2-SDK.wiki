@@ -19,7 +19,7 @@ This page covers how to setup the Custom Map SDK, how to create a basic custom m
 [![StepA6-2](images/Map-Creation-Guide/StepA6-2.png)](images/Map-Creation-Guide/StepA6-2.png)
 [![StepA6-3](images/Map-Creation-Guide/StepA6-3.png)](images/Map-Creation-Guide/StepA6-3.png)
 
-**NOTE:** If an "API Update Required" popup is displayed, press "I Made a Backup. Go Ahead!".
+If an "API Update Required" popup is displayed, press "I Made a Backup. Go Ahead!".
 
 [![StepA6-4](images/Map-Creation-Guide/StepA6-4.png)](images/Map-Creation-Guide/StepA6-4.png)
 
@@ -47,60 +47,32 @@ This page covers how to setup the Custom Map SDK, how to create a basic custom m
 
 *The demo map is a perfect place to look for examples on how to implement different functionality! It features many various things you can create using the SDK.*
 
+[![Demo Map](images/Map-Creation-Guide/demo-map.png)](images/Map-Creation-Guide/demo-map.png)
+
 # Creating your own Map
 
-1. Go to "Assets/Maps" in the project browser.
+1. Choose "Redmatch 2/New Map"
 
-[![StepB1](images/Map-Creation-Guide/StepB1.png)](images/Map-Creation-Guide/StepB1.png)
+[![StepB1](images/Map-Creation-Guide/StepB1_02.png)](images/Map-Creation-Guide/StepB1_02.png)
 
-2. Create a new folder (Right Click in Project browser > Create > Folder) and name it whatever you want (for this guide, it will be named "Tutorial Map").
+2. Enter a name for your map, then click "OK"
 
-[![StepB2](images/Map-Creation-Guide/StepB2.png)](images/Map-Creation-Guide/StepB2.png)
+[![StepB2](images/Map-Creation-Guide/StepB2_02.png)](images/Map-Creation-Guide/StepB2_02.png)
 
-3. Go into the folder, create a new scene (Right Click in project browser > Create > Scene) and name it whatever you want (for this guide, it will again be named "Tutorial Map").
+3. Press F5, or go to "Redmatch 2 > Build and Test Map".
 
-[![StepB3](images/Map-Creation-Guide/StepB3.png)](images/Map-Creation-Guide/StepB3.png)
+[![StepB3](images/Map-Creation-Guide/StepB3_02.png)](images/Map-Creation-Guide/StepB3_02.png)
 
-4. Double click the new scene to open it.
-5. Go to "Assets/Redmatch 2 Custom Map SDK/Toolkit/Prefabs/Map Creation", and drag in "KingOfTheHillZone", "MapInfo", "PostProcessing", and "Spawnpoint".
+4. Here you can assign any match settings you want. When you are ready to start, vote for your map!
 
-[![StepB5](images/Map-Creation-Guide/StepB5.png)](images/Map-Creation-Guide/StepB5.png)
-[![StepB5-2](images/Map-Creation-Guide/StepB5-2.png)](images/Map-Creation-Guide/StepB5-2.png)
+[![StepB3](images/Map-Creation-Guide/StepB4_02.png)](images/Map-Creation-Guide/StepB4_02.png)
 
-6. Add a cube (Right click in Hierachy window > 3D Object > Cube).
+> [!NOTE]
+> *You don't need to restart Redmatch 2 to test changes in your map! After making a change and saving the scene, simply save the map and press F4 (or go Redmatch 2 > Build Map). The game will automatically reload the map with your changes.*
 
-[![StepB6](images/Map-Creation-Guide/StepB6.png)](images/Map-Creation-Guide/StepB6.png)
+That is all for this section of the guide, congratulations! You can have a look at the different GameObjects in the scene to see what they can do. Go to "Assets/Redmatch 2 Custom Map SDK/Toolkit" to see everything custom map related that you can use, and experiment with different setups to see what happens. You can also go to "Tools > ProBuilder > ProBuilder Window" to open and use ProBuilder, a very useful modeling tool for creating map geometry quickly and easily. Good luck, and have fun!
 
-7. Set the cube's position to "0, -2, 0" and the scale to "10, 1, 10"
-
-[![StepB7](images/Map-Creation-Guide/StepB7.png)](images/Map-Creation-Guide/StepB7.png)
-
-8. Click on the "MapInfo" GameObject, and set "World Camera" to the "Main Camera" object.
-
-[![StepB8](images/Map-Creation-Guide/StepB8.png)](images/Map-Creation-Guide/StepB8.png)
-[![StepB8-2](images/Map-Creation-Guide/StepB8-2.png)](images/Map-Creation-Guide/StepB8-2.png)
-
-9. Go to "Assets/Redmatch 2 Custom Map SDK/Toolkit/Prefabs/Map Metadata", and drag in "ScreenshotCamera" and "ThumbnailCamera".
-
-[![StepB9](images/Map-Creation-Guide/StepB9.png)](images/Map-Creation-Guide/StepB9.png)
-[![StepB9-2](images/Map-Creation-Guide/StepB9-2.png)](images/Map-Creation-Guide/StepB9-2.png)
-
-10. Go back to the custom map's folder, and create a new map config (Right click in project browser > Create > Redmatch 2 > Map Config).
-
-[![StepB10](images/Map-Creation-Guide/StepB10.png)](images/Map-Creation-Guide/StepB10.png)
-[![StepB10-2](images/Map-Creation-Guide/StepB10-2.png)](images/Map-Creation-Guide/StepB10-2.png)
-
-11. Fill in all relevant info (Bundle Name as "tutorial_map", Name as "Tutorial Map"), and press "Generate Thumbnail" and "Generate Screenshot".
-
-[![StepB11](images/Map-Creation-Guide/StepB11.png)](images/Map-Creation-Guide/StepB11.png)
-
-12. Press F5, or go to "Redmatch 2 > Build and Test Map" and press it.
-
-[![StepB12](images/Map-Creation-Guide/StepB12.png)](images/Map-Creation-Guide/StepB12.png)
-
-13. The game should open and allow you to select and play your map.
-
-This is all for this section of the guide, congratulations! You can have a look at the different GameObjects in the scene to see what they can do. Go to "Assets/Redmatch 2 Custom Map SDK/Toolkit" to see everything custom map related that you can use, and experiment with different setups to see what happens. You can also go to "Tools > ProBuilder > ProBuilder Window" to open and use ProBuiler, a very useful tool for creating map geometry quickly and easily. Good luck, and have fun!
+\- Rug and microman
 
 # Uploading your Map to the Steam Workshop
 
