@@ -8,10 +8,9 @@ This page covers how to setup the Custom Map SDK, how to create a basic custom m
 [![StepA2](images/Map-Creation-Guide/StepA2.png)](images/Map-Creation-Guide/StepA2.png)
 
 3. Create a new 2019.4.41f1 project in Unity Hub (Projects -> + New Project -> 3D (Built-in Render Pipeline)).
-4. Delete all files in the Assets folder.
+4. In the Project panel, delete all files in the Assets folder.
 
 [![StepA4](images/Map-Creation-Guide/StepA4.png)](images/Map-Creation-Guide/StepA4.png)
-[![StepA4-2](images/Map-Creation-Guide/StepA4-2.png)](images/Map-Creation-Guide/StepA4-2.png)
 
 5. Download the [Redmatch 2 Custom Map SDK](https://redmatchgame.com/Redmatch%202%20Custom%20Map%20SDK.unitypackage).
 6. Import the Custom Map SDK package into unity (Right click in the Project panel > Import Package > Custom Package) and press "Import" on the popup window.
