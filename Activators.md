@@ -10,8 +10,8 @@ There are 4 types of Activators: GenericActivator, TargetActivator, MathActivato
 | Variable | Definition | Type |
 | --- | --- | --- |
 | `conditionalLogicType` | The type of conditional logic check to be run before executing any actions. If the logic check does not pass, the rest of the Activator's logic will not run. | ConditionalLogicType: NoRequirement, LessThan, LessThanOrEqualTo, EqualTo, MoreThanOrEqualTo, MoreThan, NotEqualTo |
-| `firstValue` | The first value to be used, if conditional logic is running. | [ValueSource](value-source.html) |
-| `secondValue` | The second value to be used, if conditional logic is running. | [ValueSource](value-source.html) |
+| `firstValue` | The first value to be used, if conditional logic is running. | [ValueSource](#valuesource) |
+| `secondValue` | The second value to be used, if conditional logic is running. | [ValueSource](#valuesource) |
 | `playerFilter` | The type of player filter to be used. Use NonPlayerOnly to only allow objects to activate this Activator; otherwise, use the corresponding type of player filter you want.<br><br>If the object / player does not match the filter, the rest of the Activator's logic will not run. | PlayerFilterMode: NoFilter, NonPlayerOnly, PlayerOnly, LocalPlayerOnly, HostPlayerOnly |
 | `playerTeamRequirementType` | The type of team requirement check to be used. Note that if the activator source is not given, the team requirement check will be ignored, and the rest of the Activator's logic will run as normal. | PlayerTeamRequirementType: NoRequirement, SpecificTeam, AnyTeamExcept |
 | `playerStatRequirementType` | The type of stat requirement check to be used. Note that if the activator source is not given, the stat requirement check will be ignored, and the rest of the Activator's logic will run as normal. | PlayerStatRequirementType: NoRequirement, MoreThan, EqualTo, LessThan |
@@ -53,7 +53,56 @@ This Activator specifically acts on a given target. It can be set to Dynamic mod
 | `useTeleportLocationRotation` | If true, the teleportee's rotation will be set to the rotation of the teleport destination. | bool (true or false) |
 | `keepOffsetWhenTeleporting` | If true, the teleport destination will be offset by the relative positional offset between the teleportee and this TargetActivator. | bool (true or false) |
 
-# Value sources
+# Math Activator
+This Activator runs special calculations that take two input values from a ValueSource, run a specific operation, and then outputs to a HealthSyncer or IntSyncer.
+| Variable | Definition | Type |
+| --- | --- | --- |
+| `calculations` | The list of calculations to run when activated. Calculations are run top to bottom (higher ones run first). | [MathCalculation](#mathcalculation)[] (multiple values allowed) |
+
+## MathCalculation
+Contains info on a calculation, namely the inputs, output, and what operation to run.
+| Variable | Definition | Type |
+| --- | --- | --- |
+| `calculationType` | The type of operation to run. | [CalculationType][#calculationtype]: Add, Subtract, Multiply, Divide, Exponent, Root, Remainder, LowestValue, HighestValue, RandomRange, BooleanAND, BooleanOR, BooleanNAND, BooleanXOR, BooleanNOR, BooleanXNOR |
+| `firstValue` | The first value to be used. | [ValueSource](#valuesource) |
+| `secondValue` | The second value to be used. | [ValueSource](#valuesource) |
+| `output` | What to output to. Only IntSyncer and HealthSyncer values are valid for outputs. | [ValueSource](#valuesource) |
+
+### CalculationType
+Each calculation type runs a specific operation, and they come in several different categories.
+| Calculation Category | Calculation Type | Definition |
+| --- | --- | --- |
+| Alegbra | `Add` | Returns first increased by second. |
+| | `Subtract` | Returns first subtracted by second. |
+| | `Multiply` | Returns first multiplied by second. |
+| | `Divide` | Returns first divided by second, rounded towards zero. |
+| | `Exponent` | Returns first to the power of second (e.g. first = 10, second = 2, output = 100) |
+| | `Root` | Returns first to the root of second, rounded to the nearest whole number (e.g. first = 15, second = 2, output = 4) |
+| | `Remainder` | Returns the remainder of first divided by second, rounded to the nearest whole number. The exact functionality is shown on the [Microsoft Docs](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/arithmetic-operators#integer-remainder.) |
+| Comparisons | `LowestValue` | Outputs the lowest value. |
+| | `HighestValue` | Outputs the highest value. |
+| Random | `RandomRange` | Outputs a random value within the range of first and second (e.g. first = 0, second = 5, this can return anywhere from 0 to 5) |
+| Boolean | | Boolean logic operations. Most are fairly specialised, but AND and OR may be useful. Boolean operations work by comparing the two values as true/false and, based on what they both are, outputting another true/false value. In this case, a "true" input value is 1 or greater, and a "false" input value is 0 or less. A "true" output value is always 1, and a "false" output value is always 0. |
+| | `BooleanAND` | Boolean AND operation. If first and second are true, output true. Otherwise, output false.  |
+| | `BooleanOR` | Boolean OR operation. If first or second are true, output true. Otherwise, output false. |
+| | `BooleanNAND` | Boolean NOT AND operation. If first or second are true, output false. Otherwise, output true. |
+| | `BooleanXOR` | Boolean EXCLUSIVE OR operation. If only first is true, or only second is true, output true. Otherwise, output false. |
+| | `BooleanNOR` | Boolean NOT OR operation. If first or second are true, output false. Otherwise, output true. |
+| | `BooleanXNOR` | Boolean EXCLUSIVE NOT OR operation. If only first is true, or only second is true, output false. Otherwise, output true. |
+
+# HostActivator
+This Activator runs special logic that can only be executed by the host Player, and currently only includes custom win logic.
+If the HostActivator is triggered by a non-host Player, nothing will happen.
+| Variable | Definition | Type |
+| --- | --- | --- |
+| `endMatch` | Whether or not to end the match when this Activator is successfully activated. | bool (true or false) |
+| `enableCustomWinLogic` | Whether or not to run custom win logic when the match is being ended by this Activator. | bool (true or false) |
+| `winLogicType` | How to evaluate the winner of the game (works in all modes). Types are self-explanatory, except for one: TriggerSource will set the winner as the Activator's source (or their team). If the Activator's source is empty, it will call a draw. | WinLogicType: MostKills, MostPoints, MostDeaths, TriggerSource |
+| `doDynamicTeamWinLogic` | Whether or not to use the winLogicType for evaluating the winner. If set to false, the customWinTeam will be used. | bool (true or false) |
+| `customWinTeam` | If doDynamicTeamWinLogic is false (and custom win logic is running), this will be used as the winning team. | Team: Red, Blue, Yellow, Green, Infected, Survivor |
+| `draw` | When running team custom win logic, whether or not to call a draw. If this value is true, it overrides all other dynamic team win logic. | bool (true or false) |
+
+# ValueSource
 
 Conditional logic and MathActivator calculations can read values from constants, IntSyncer, HealthSyncer, room info, or trigger source data.
 
