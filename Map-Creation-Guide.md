@@ -1,6 +1,6 @@
 This page covers how to setup the Custom Map SDK, how to create a basic custom map, and how to upload it to the Steam Workshop. Specific details (like custom component logic, map design, etc.) are not covered here.
 
-# Initial SDK Setup, Section A
+# Initial SDK Setup
 1. Download and install [Unity Hub](https://unity.com/download). This will require an account, which can be created / signed into via an email address, Google account, Apple account, or SSO.
 2. Install [Unity 2019.4.41f1](unityhub://2019.4.41f1/fb553f8fdd6c). This install via Unity Hub.
 3. Create a new 2019.4.41f1 project in Unity Hub (Projects -> + New Project -> 3D (Built-in Render Pipeline)).
@@ -42,7 +42,7 @@ This page covers how to setup the Custom Map SDK, how to create a basic custom m
 
 <a href="https://github.com/user-attachments/assets/a918d7f6-5917-44b7-a79d-3124044584ff"><img alt="StepA12" width="320" height="200" src="https://github.com/user-attachments/assets/a918d7f6-5917-44b7-a79d-3124044584ff" /></a>
 
-# Creating your own Map, Section B
+# Creating your own Map
 1. Go to "Assets/Maps" in the project browser.
 
 <a href="https://github.com/user-attachments/assets/8807641a-9010-4915-97db-3171bd8aa6ba"><img alt="StepB1" width="320" height="200" src="https://github.com/user-attachments/assets/8807641a-9010-4915-97db-3171bd8aa6ba" /></a>
@@ -96,7 +96,7 @@ This page covers how to setup the Custom Map SDK, how to create a basic custom m
 
 This is all for this section of the guide, congratulations! You can have a look at the different GameObjects in the scene to see what they can do, go to "Assets/Redmatch 2 Custom Map SDK/Toolkit" to see everything custom map related that you can use, and experiment with different setups to see what happens. You can also go to "Tools > ProBuilder > ProBuilder Window" to open and use ProBuiler, a very useful tool for creating map geometry quickly and easily. Good luck, and have fun!
 
-# Uploading your Map to the Steam Workshop, Section C
+# Uploading your Map to the Steam Workshop
 If you feel your map is ready for release, you can upload it for others to play through the following steps:
 1. Go to "Redmatch 2 > Upload Map to Workshop" and press it. Make sure to generate at least 2 screenshots via the config before uploading.
 
