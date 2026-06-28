@@ -53,24 +53,42 @@ If an "API Update Required" popup is displayed, press "I Made a Backup. Go Ahead
 
 1. Choose "Redmatch 2/New Map"
 
-[![StepB1](images/Introduction/StepB1_02.png)](images/Introduction/StepB1_02.png)
+[![StepB1](images/Introduction/StepB1.png)](images/Introduction/StepB1.png)
 
 2. Enter a name for your map, then click "OK"
 
-[![StepB2](images/Introduction/StepB2_02.png)](images/Introduction/StepB2_02.png)
+[![StepB2](images/Introduction/StepB2.png)](images/Introduction/StepB2.png)
 
 3. Press F5, or go to "Redmatch 2 > Build and Test Map".
 
-[![StepB3](images/Introduction/StepB3_02.png)](images/Introduction/StepB3_02.png)
+[![StepB3](images/Introduction/StepB3.png)](images/Introduction/StepB3.png)
 
 4. Here you can assign any match settings you want. When you are ready to start, vote for your map!
 
-[![StepB3](images/Introduction/StepB4_02.png)](images/Introduction/StepB4_02.png)
+[![StepB4](images/Introduction/StepB4.png)](images/Introduction/StepB4.png)
+[![StepB4](images/Introduction/StepB4-2.png)](images/Introduction/StepB4-2.png)
 
 > [!NOTE]
 > You don't need to restart Redmatch 2 to test changes in your map! After making a change and saving the scene, simply save the map and press F4 (or go Redmatch 2 > Build Map). The game will automatically reload the map with your changes.
 
-That is all for this section of the guide, congratulations! You can have a look at the different GameObjects in the scene to see what they can do. Go to "Assets/Redmatch 2 Custom Map SDK/Toolkit" to see everything custom map related that you can use, and experiment with different setups to see what happens. You can also go to "Tools > ProBuilder > ProBuilder Window" to open and use ProBuilder, a very useful modeling tool for creating map geometry quickly and easily. Good luck, and have fun!
+5. You may notice that the lighting in this level is quite dark. That's because the lighting isn't baked! To bake the lighting, first go to Window > Rendering > Lighting Settings, to open the Lighting panel.
+
+[![StepB5](images/Introduction/StepB5.png)](images/Introduction/StepB5.png)
+
+6. Click "Generate Lighting." This will perform raytracing and save the results as lightmaps in a folder with the same name as your map. Every map in Redmatch 2 has lighting baked in this way.
+
+[![StepB6](images/Introduction/StepB6.png)](images/Introduction/StepB6.png)
+
+7. As you can see, the lighting looks much less harsh. Save your map with Ctrl + S, and then build it again with F4 (or Redmatch 2 > Build Map).
+
+[![StepB7](images/Introduction/StepB7.png)](images/Introduction/StepB7.png)
+
+8. Looks better! Baking your lighting is very important to your map looking good. You'll need to click "Generate Lighting" manually whenever you want to bake the lighting. Any geometry changes will usually cause the lighting to need to be re-generated.
+
+[![StepB8](images/Introduction/StepB8.png)](images/Introduction/StepB8.png)
+
+
+That is all for this section of the guide, congratulations! You can have a look at the different GameObjects in the scene to see what they can do. Go to "Assets/Redmatch 2 Custom Map SDK/Toolkit" in the Project panel to see everything custom map related that you can use, and experiment with different objects to see what happens. You can also go to "Tools > ProBuilder > ProBuilder Window" to open and use ProBuilder, a very useful modeling tool for creating map geometry quickly and easily. Good luck, and have fun!
 
 \- Rug and microman
 
