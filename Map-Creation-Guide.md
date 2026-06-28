@@ -1,3 +1,37 @@
+
+![first Image]("https://github.com/user-attachments/assets/96512e78-7bc3-4070-82cb-e1dc09b8ad9f")
+<img width="1679" height="977" alt="StepA4" src="https://github.com/user-attachments/assets/96512e78-7bc3-4070-82cb-e1dc09b8ad9f" />
+<img width="1679" height="981" alt="StepA4-2" src="https://github.com/user-attachments/assets/c352f227-183f-4264-8ffb-71e73d9f52ed" />
+<img width="1679" height="977" alt="StepA6" src="https://github.com/user-attachments/assets/4f769636-188f-4199-a3cb-ebe914ddd9d0" />
+<img width="1679" height="958" alt="StepA6-2" src="https://github.com/user-attachments/assets/ab5894e4-f343-4069-8b70-d22a2db9704e" />
+<img width="1679" height="981" alt="StepA6-3" src="https://github.com/user-attachments/assets/6163e8ca-112c-4660-b7e6-cc36cc6f3db2" />
+<img width="1679" height="959" alt="StepA6-4" src="https://github.com/user-attachments/assets/5ecc4a52-e4ad-4cc6-8f15-6c75c60063c0" />
+<img width="1679" height="959" alt="StepA7" src="https://github.com/user-attachments/assets/9a6207d0-8266-4dff-915e-69da0d834e04" />
+<img width="1679" height="975" alt="StepA8" src="https://github.com/user-attachments/assets/71336c05-18a0-405b-9395-399bab51eaab" />
+<img width="1679" height="975" alt="StepA9" src="https://github.com/user-attachments/assets/df528d92-e162-47fd-a081-1f980f01dd83" />
+<img width="1679" height="977" alt="StepA9-2" src="https://github.com/user-attachments/assets/90a06f68-1127-415f-97f3-27c8509cd602" />
+<img width="1679" height="976" alt="StepA11" src="https://github.com/user-attachments/assets/46c26442-439b-44ea-ab79-8733afa82bc2" />
+<img width="1679" height="977" alt="StepA11-2" src="https://github.com/user-attachments/assets/342cd487-0882-49c3-bd6d-191d3945614d" />
+<img width="1679" height="979" alt="StepA12" src="https://github.com/user-attachments/assets/a918d7f6-5917-44b7-a79d-3124044584ff" />
+<img width="1679" height="954" alt="StepB1" src="https://github.com/user-attachments/assets/8807641a-9010-4915-97db-3171bd8aa6ba" />
+<img width="1679" height="977" alt="StepB2" src="https://github.com/user-attachments/assets/cc017bba-d48f-4640-a257-5b96be8c5e78" />
+<img width="1679" height="954" alt="StepB3" src="https://github.com/user-attachments/assets/3d693216-9294-43c8-b953-93849ef01b62" />
+<img width="1679" height="976" alt="StepB5" src="https://github.com/user-attachments/assets/fadf81b6-055b-488b-849f-e53b61d8f02c" />
+<img width="1679" height="976" alt="StepB5-2" src="https://github.com/user-attachments/assets/a4e08e54-ad6b-4058-a905-55ea95db095e" />
+<img width="1677" height="977" alt="StepB6" src="https://github.com/user-attachments/assets/2eb48d35-fa0d-4481-b546-cf43d489c89a" />
+<img width="1679" height="977" alt="StepB7" src="https://github.com/user-attachments/assets/b4f7a977-b28d-4293-929f-475181d619ea" />
+<img width="1679" height="976" alt="StepB8" src="https://github.com/user-attachments/assets/ba1c9d25-066f-4dcd-b8c5-ed06a0c9daad" />
+<img width="1679" height="978" alt="StepB8-2" src="https://github.com/user-attachments/assets/179d0f97-a083-4aa8-b4ba-a35906b8596f" />
+<img width="1679" height="975" alt="StepB9" src="https://github.com/user-attachments/assets/766cf29e-3a35-446a-8a9d-97c7176932bb" />
+<img width="1679" height="977" alt="StepB9-2" src="https://github.com/user-attachments/assets/9f99d66f-77d8-470d-9910-125b31512b8a" />
+<img width="1679" height="976" alt="StepB10" src="https://github.com/user-attachments/assets/af72d8e8-2a25-4a68-8a68-51e6fd53489b" />
+<img width="1679" height="956" alt="StepB10-2" src="https://github.com/user-attachments/assets/d5840bf5-7b2d-4df0-bf93-fe7d3dcbfac3" />
+<img width="1679" height="980" alt="StepB11" src="https://github.com/user-attachments/assets/c45d7c12-5f8c-43c5-a2b0-9fe3114e7df8" />
+<img width="1679" height="977" alt="StepB12" src="https://github.com/user-attachments/assets/d74cb3f9-35ea-4a74-9e00-e1dafcbba899" />
+<img width="1679" height="977" alt="StepC1" src="https://github.com/user-attachments/assets/d09c4d61-5ea1-4e43-9e6d-69af1f18a573" />
+<img width="1679" height="1049" alt="StepC2" src="https://github.com/user-attachments/assets/c7af6b40-f2e7-462c-9a08-ffe3769de938" />
+<img width="1679" height="951" alt="StepC3" src="https://github.com/user-attachments/assets/8fb65a06-3029-4ea4-b2e5-d6db943503df" />
+<img width="1679" height="949" alt="StepC3-2" src="https://github.com/user-attachments/assets/f5fd2713-514e-4680-8010-099ba232a960" />
 This page covers how to setup the Custom Map SDK, how to create a basic custom map, and how to upload it to the Steam Workshop. Specific details (like custom component logic, map design, etc.) are not covered here.
 
 # Initial SDK Setup
