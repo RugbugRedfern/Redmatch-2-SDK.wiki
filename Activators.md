@@ -29,10 +29,10 @@ The general purpose Activator, which has a variety of actions that interact with
 | `randomObjectToEnable` | The list of objects that may be enabled. When logic is running, a random object from this list will be enabled. | GameObjectSyncer[] (multiple values allowed) |
 | `randomObjectToDisable` | The list of objects that may be disabled. When logic is running, a random object from this list will be disabled. | GameObjectSyncer[] (multiple values allowed) |
 | `randomActivatorToTrigger` | The list of Activators that may be activated. When logic is running, a random Activator from this list will be activated. | Activator[] (multiple values allowed) |
-| `animatorActions` | The list of Animator actions to be performed. | [AnimatorActionData](#animator-action-data)[] (multiple values allowed) |
+| `animatorActions` | The list of Animator actions to be performed. | [AnimatorActionData](#animatoractiondata)[] (multiple values allowed) |
 | `activatorActions` | The list of Activators to be activated. | Activator[] (multiple values allowed) |
-| `healthSyncerActions` | The list of HealthSyncer actions to be performed. | [HealthSyncerActionData](#health-syncer-action-data)[] (multiple values allowed) |
-| `intSyncerActions` | The list of IntSyncer actions to be performed. | [IntSyncerActionData](#int-syncer-action-data)[] (multiple values allowed) |
+| `healthSyncerActions` | The list of HealthSyncer actions to be performed. | [HealthSyncerActionData](#healthsynceractiondata)[] (multiple values allowed) |
+| `intSyncerActions` | The list of IntSyncer actions to be performed. | [IntSyncerActionData](#intsynceractiondata)[] (multiple values allowed) |
 
 # Target Activator
 This Activator specifically acts on a given target. It can be set to Dynamic mode to use the Activator target, or Preset mode to use a specific object.
