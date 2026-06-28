@@ -1,4 +1,4 @@
-This page covers how to setup the Custom Map SDK, how to create a basic custom map, and how to upload it to the Steam Workshop. Specific details (like custom component logic, map design, etc.) are not covered here.
+This page covers how to setup the Custom Map SDK, how to create a basic custom map, and how to upload it to the Steam Workshop.
 
 # Initial SDK Setup
 1. Download and install [Unity Hub](https://unity.com/download). This will require a free account.
