@@ -63,7 +63,7 @@ This Activator runs special calculations that take two input values from a Value
 Contains info on a calculation, namely the inputs, output, and what operation to run.
 | Variable | Definition | Type |
 | --- | --- | --- |
-| `calculationType` | The type of operation to run. | [CalculationType][#calculationtype]: Add, Subtract, Multiply, Divide, Exponent, Root, Remainder, LowestValue, HighestValue, RandomRange, BooleanAND, BooleanOR, BooleanNAND, BooleanXOR, BooleanNOR, BooleanXNOR |
+| `calculationType` | The type of operation to run. | [CalculationType](#calculationtype): Add, Subtract, Multiply, Divide, Exponent, Root, Remainder, LowestValue, HighestValue, RandomRange, BooleanAND, BooleanOR, BooleanNAND, BooleanXOR, BooleanNOR, BooleanXNOR |
 | `firstValue` | The first value to be used. | [ValueSource](#valuesource) |
 | `secondValue` | The second value to be used. | [ValueSource](#valuesource) |
 | `output` | What to output to. Only IntSyncer and HealthSyncer values are valid for outputs. | [ValueSource](#valuesource) |
