@@ -18,9 +18,10 @@ This page covers how to setup the Custom Map SDK, how to create a basic custom m
 [![StepA6](images/Map-Creation-Guide/StepA6.png)](images/Map-Creation-Guide/StepA6.png)
 [![StepA6-2](images/Map-Creation-Guide/StepA6-2.png)](images/Map-Creation-Guide/StepA6-2.png)
 [![StepA6-3](images/Map-Creation-Guide/StepA6-3.png)](images/Map-Creation-Guide/StepA6-3.png)
-[![StepA6-4](images/Map-Creation-Guide/StepA6-4.png)](images/Map-Creation-Guide/StepA6-4.png)
 
 **NOTE:** If an "API Update Required" popup is displayed, press "I Made a Backup. Go Ahead!".
+
+[![StepA6-4](images/Map-Creation-Guide/StepA6-4.png)](images/Map-Creation-Guide/StepA6-4.png)
 
 7. Go to "Window > Package Manager"
 
