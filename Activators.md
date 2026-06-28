@@ -77,7 +77,7 @@ Each calculation type runs a specific operation, and they come in several differ
 | | `Multiply` | Returns first multiplied by second. |
 | | `Divide` | Returns first divided by second, rounded towards zero. |
 | | `Exponent` | Returns first to the power of second (e.g. first = 10, second = 2, output = 100) |
-| | `Root` | Returns first to the root of second, rounded to the nearest whole number (e.g. first = 15, second = 2, output = 4) |
+| | `Root` | Returns first to the root of second, rounded to the nearest whole number (e.g. first = 16, second = 2, output = 4) |
 | | `Remainder` | Returns the remainder of first divided by second, rounded to the nearest whole number. The exact functionality is shown on the [Microsoft Docs](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/arithmetic-operators#integer-remainder.) |
 | Comparisons | `LowestValue` | Outputs the lowest value. |
 | | `HighestValue` | Outputs the highest value. |
