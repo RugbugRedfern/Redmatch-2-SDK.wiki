@@ -2,7 +2,8 @@ This page covers how to setup the Custom Map SDK, how to create a basic custom m
 
 # Initial SDK Setup
 1. Download and install [Unity Hub](https://unity.com/download). This will require a free account.
-2. Install [Unity 2019.4.41f1](unityhub://2019.4.41f1/fb553f8fdd6c). This installs via Unity Hub.
+2. Install [Unity 2019.4.41f1](https://unity.com/releases/editor/whats-new/2019.4.41f1) through Unity Hub.
+<a href="images/Map-Creation-Guide/StepA2.png"><img alt="StepA2" width="400" height="250" src="images/Map-Creation-Guide/StepA2.png" /></a>
 3. Create a new 2019.4.41f1 project in Unity Hub (Projects -> + New Project -> 3D (Built-in Render Pipeline)).
 4. Delete all files in the Assets folder.
 
