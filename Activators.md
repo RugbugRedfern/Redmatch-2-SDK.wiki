@@ -82,7 +82,7 @@ Each calculation type runs a specific operation, and they come in several differ
 | Comparisons | `LowestValue` | Outputs the lowest value. |
 | | `HighestValue` | Outputs the highest value. |
 | Random | `RandomRange` | Outputs a random value within the range of first and second (e.g. first = 0, second = 5, this can return anywhere from 0 to 5) |
-| Boolean | | Boolean logic operations. Most are fairly specialised, but AND and OR may be useful. Boolean operations work by comparing the two values as true/false and, based on what they both are, outputting another true/false value. In this case, a "true" input value is 1 or greater, and a "false" input value is 0 or less. A "true" output value is always 1, and a "false" output value is always 0. |
+| Boolean | | Boolean logic operations. Most are fairly specialised, but AND and OR may be useful. Boolean operations work by comparing the two values as true/false and, based on what they both are, outputting another true/false value. In this case, a "true" input value is any non-zero value, and a "false" input value is 0. A "true" output value is always 1, and a "false" output value is always 0. |
 | | `BooleanAND` | Boolean AND operation. If first and second are true, output true. Otherwise, output false.  |
 | | `BooleanOR` | Boolean OR operation. If first or second are true, output true. Otherwise, output false. |
 | | `BooleanNAND` | Boolean NOT AND operation. If first or second are true, output false. Otherwise, output true. |
@@ -103,8 +103,16 @@ If the HostActivator is triggered by a non-host Player, nothing will happen.
 | `draw` | When running team custom win logic, whether or not to call a draw. If this value is true, it overrides all other dynamic team win logic. | bool (true or false) |
 
 # ValueSource
+Used by all Activators for conditional logic, as well as the MathActivator for calculations. Used as a way to get an integer (non-decimal number) value from certain sources, including a constant value, IntSyncer, HealthSyncer, room info, and the Activator's source. It can also be used to set values (such as in MathActivator calculations), but this is less common.
 
-Conditional logic and MathActivator calculations can read values from constants, IntSyncer, HealthSyncer, room info, or trigger source data.
+| Variable | Definition | Type |
+| --- | --- | --- |
+| `sourceType` | The type of source to get/set a value from. RoomInfo and FromTriggerSource have extra options via `roomInfoType` and `triggerSourceType`, respectively. | SourceType: Constant, IntSyncer, HealthSyncer, RoomInfo, FromTriggerSource |
+| `constantInt` | The integer value to use, if `sourceType` is Constant. | integer (-2,147,483,648 to 2,147,483,647) |
+| `intSyncer` | The IntSyncer to use, if `sourceType` is IntSyncer. | IntSyncer |
+| `healthSyncer` | The HealthSyncer to use, if `sourceType` is HealthSyncer. | HealthSyncer |
+| `roomInfo` | The type of room info value to use, if `sourceType` is RoomInfo. | RoomInfo: CurrentPlayerCount, MaxPlayerCount, CurrentTime, TotalTime, TeamCount, IsTeamMode, IsDeathmatch, IsKOTH, IsTDM, IsOITC, IsInfection |
+| `triggerSourceType` | The type of Activator / trigger source info value to use, if `sourceType` is FromTriggerSource. Note that TruncatedSteamID gives a value that is related to the player's SteamID, and is constant for each player, but does not visually / numerically resemble the SteamID. | TriggerSourceType: Kills, Deaths, Points, TruncatedSteamID |
 
 # Action Data
 
