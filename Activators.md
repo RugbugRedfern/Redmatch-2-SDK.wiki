@@ -78,7 +78,7 @@ Each calculation type runs a specific operation, and they come in several differ
 | | `Divide` | Returns first divided by second, rounded towards zero. |
 | | `Exponent` | Returns first to the power of second (e.g. first = 10, second = 2, output = 100) |
 | | `Root` | Returns first to the root of second, rounded to the nearest whole number (e.g. first = 16, second = 2, output = 4) |
-| | `Remainder` | Returns the remainder of first divided by second, rounded to the nearest whole number. The exact functionality is shown on the [Microsoft Docs](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/arithmetic-operators#integer-remainder.) |
+| | `Remainder` | Returns the remainder of first divided by second, rounded to the nearest whole number. The exact functionality is shown on the [Microsoft Docs](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/arithmetic-operators#integer-remainder). |
 | Comparisons | `LowestValue` | Outputs the lowest value. |
 | | `HighestValue` | Outputs the highest value. |
 | Random | `RandomRange` | Outputs a random value within the range of first and second (e.g. first = 0, second = 5, this can return anywhere from 0 to 5) |
@@ -122,7 +122,7 @@ Contains data relating to modifying the state of AnimatorSyncers.
 | `actionType` | The type of action to be performed. | AnimatorActionType: SetFloat, SetRandomFloatFrom0To1, SetInteger, SetBool, SetTrigger, ResetTrigger |
 | `parameter` | The parameter to be modified on the AnimatorSyncer. | string (plain text value) |
 | `floatValue` | The value to be used (if modifying a float value). | float (decimal number) |
-| `intValue` | The value to be used (if modifying an int value). | integer (whole number) |
+| `intValue` | The value to be used (if modifying an int value). | integer (-2,147,483,648 to 2,147,483,647) |
 | `boolValue` | The value to be used (if modifying a bool value). | bool (true or false) |
 
 ## HealthSyncerActionData
@@ -133,7 +133,7 @@ Contains data relating to modifying the state of HealthSyncers.
 | --- | --- | --- |
 | `healthSyncer` | The HealthSyncer that will be affected by the action. | HealthSyncer |
 | `actionType` | The type of action to be performed. | HealthSyncerActionType: ChangeValue, SetValue, DynamicFromDamageableTrigger |
-| `amount` | The value to be used. | integer (whole number) |
+| `amount` | The value to be used. | integer (-2,147,483,648 to 2,147,483,647) |
 
 ## IntSyncerActionData
 
@@ -143,5 +143,5 @@ Contains data relating to modifying the state of IntSyncers.
 | --- | --- | --- |
 | `hintSyncer` | The IntSyncer that will be affected by the action. | IntSyncer |
 | `actionType` | The type of action to be performed. | HealthSyncerActionType: ChangeValue, SetValue, DynamicFromDamageableTrigger |
-| `amount` | The value to be used. | integer (whole number) |
+| `amount` | The value to be used. | integer (-2,147,483,648 to 2,147,483,647) |
 
