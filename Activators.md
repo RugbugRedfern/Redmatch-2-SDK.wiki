@@ -17,8 +17,8 @@ There are 4 types of Activators: GenericActivator, TargetActivator, MathActivato
 | `playerStatRequirementType` | The type of stat requirement check to be used. Note that if the activator source is not given, the stat requirement check will be ignored, and the rest of the Activator's logic will run as normal. | PlayerStatRequirementType: NoRequirement, MoreThan, EqualTo, LessThan |
 | `actionDelay` | The delay before the Activator's logic will be run. Note that all logic checks are performed only once when the Activator is activated, and will not be re-checked after the delay. | float (decimal value) |
 | `cooldown` | The minimum time before the activator can run again. Note that this is the cooldown between **any** activation, including ones where the Activator's logic did not run due to failing a logic check. | float (decimal value) |
-[!NOTE]
-When an Activator is disabled, it will still run as normal, unless `actionDelay` is higher than zero. If it gets re-enabled, all delayed activations will happen at their designated time - i.e., if it is re-enabled after more than <`actionDelay`> seconds, all delayed activations will trigger at once.
+> [!NOTE]
+> When an Activator is disabled, it will still run as normal, unless `actionDelay` is higher than zero. If it gets re-enabled, all delayed activations will happen at their designated time - i.e., if it is re-enabled after more than <`actionDelay`> seconds, all delayed activations will trigger at once.
 
 # Generic Activator
 The general purpose Activator, which has a variety of actions that interact with Syncers and other Activators in simple ways. Use it to enable/disable objects, trigger other Activators, modify HealthSyncers/IntSyncers, or set Animator parameters.
