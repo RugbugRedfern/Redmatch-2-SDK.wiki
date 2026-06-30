@@ -1,0 +1,119 @@
+Triggers are the components that allow players and the game itself to interact with custom logic via [Activators](https://github.com/RugbugRedfern/Redmatch-2-SDK/wiki/Activators). When one is triggered by its corresponding event (e.g. something entering a StayTrigger), it will cause a trigger execution, activating all linked Activators from top to bottom (higher ones run first).
+
+Triggers pass on a **target** and **source** to each Activator they activate, where The target is the GameObject that caused the original trigger execution (e.g. any object entering a StayTrigger). The source is the Player that the trigger execution comes from (e.g. the Player that executed an InputTrigger). Some triggers may leave the target and source empty (e.g. the MapLoadedTrigger), some may only give a source (e.g. the PlayerDiedTrigger), and some may only give a target (e.g. the StayTrigger, when a non-player object is staying).
+
+Some triggers (e.g. the DamageableTrigger) may pass on extra info (in this case, the damage dealt) to each Activator. Note that this extra info will only be given to Activators directly activated by the Trigger, and not to Activators activated by a GenericActivator.
+
+There are 11 types of Triggers: EnterTrigger, StayTrigger, ExitTrigger, DamageableTrigger, PlayerGotKillTrigger, PlayerDiedTrigger, InputTrigger, MapLoadedTrigger, GameEndedTrigger, TimeTrialStartedTrigger, and TimeTrialFinishedTrigger.
+
+# Shared Variables and Logic
+
+| Variable | Definition | Type |
+| --- | --- | --- |
+| `activators` | The list of Activators to activate whenever a trigger execution occurs. | Activator[] (multiple values allowed) |
+
+# EnterTrigger
+This Trigger will execute when a player / object enters the attached Collider. The Collider must be marked as "Trigger".
+
+**Target**: The Player object / ObjectSyncer that enters this trigger.
+
+**Source**: The Player that enters this trigger. No source is given if an object enters the trigger.
+
+
+# StayTrigger
+This Trigger will execute when an object/player stays within the attached Collider. The Collider must be marked as "Trigger".
+It will first execute after `initialDelay` seconds, then execute again every `repeatDelay` seconds, at a minimum of every 0.01 seconds.
+
+**Target**: The Player object / ObjectSyncer that is within this trigger.
+
+**Source**: The Player that is within this trigger. No source is given if an object enters the trigger.
+
+> [!NOTE]
+> Every `repeatDelay` seconds, this will execute once per Player object / ObjectSyncer within the trigger.
+
+| Variable | Definition | Type |
+| --- | --- | --- |
+| `initialDelay` | Per object within the trigger, how long (in seconds) before the first execution occurs. Objects that leave the trigger before the delay is over will not cause an execution. | float (decimal value) |
+| `repeatDelay` | How often (in seconds) executions should happen per object within the trigger. The Trigger's actual repeat delay can only go to a minimum of 0.01s (as such, `repeatDelay` values below this will not work) | float (decimal value) |
+
+
+# ExitTrigger
+This Trigger will execute when an object/player leaves the attached Collider. The Collider must be marked as "Trigger".
+
+**Target**: The Player object / ObjectSyncer that exits this trigger.
+
+**Source**: The Player that exits this trigger. No source is given if an object exits the trigger.
+
+
+# DamageableTrigger
+This Trigger will execute when it is dealt damage by any player. Syncs over the network, and requires a MyceliumIdentity on the same object the Trigger is placed on.
+
+**Target**: The object of the Player that deals damage to this Trigger.
+
+**Source**: The Player that deals damage to this Trigger.
+
+> [!NOTE]
+> Shotguns will only cause an execution once per shot, rather than once per pellet.
+
+| Variable | Definition | Type |
+| --- | --- | --- |
+| `minimumDamage` | Minimum amount of damage needed to be dealt to cause an execution. | float (decimal value) |
+
+
+# PlayerGotKillTrigger
+This Trigger will execute when any player gets a kill.
+
+**Target**: None.
+
+**Source**: The Player that gets the kill.
+
+
+# PlayerDiedTrigger
+This Trigger will execute when any player dies.
+
+**Target**: None.
+
+**Source**: The Player that dies.
+
+
+# InputTrigger
+This Trigger, by default, will execute when any player presses/holds/releases the given key / axis. It is a unique Trigger in the fact that it can be set to not sync (only take local inputs), or only send inputs to (and only execute on) the host player.
+
+**Target**: The object of the Player that presses / holds / releases the given input.
+
+**Source**: The Player that presses / holds / releases the given input.
+
+
+# MapLoadedTrigger
+This Trigger will execute when the map is fully loaded.
+
+**Target**: None.
+
+**Source**: None.
+
+
+# GameEndedTrigger
+This Trigger will execute when the match ends and the match end screen and leaderboard is displayed.
+
+**Target**: None.
+
+**Source**: None.
+
+
+# TimeTrialStartedTrigger
+This Trigger will execute when a time trial is started.
+
+**Target**: The object of the Player that starts the time trial.
+
+**Source**: The Player that starts the time trial.
+
+
+# TimeTrialFinishedTrigger
+This Trigger will execute when a time trial is finished.
+
+**Target**: The object of the Player that finishes the time trial.
+
+**Source**: The Player that finishes the time trial.
+
+> [!NOTE]
+> This Trigger will not execute if the Player dies / is killed during the time trial.
