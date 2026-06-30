@@ -1,7 +1,7 @@
 Activators are the main functional components in the SDK. When one is activated by a Trigger or Activator, it will first run several logic checks. 
 If these checks pass, the Activator moves on to performing actions specific to the Activator.
 
-Activators have **targets** and **sources**. The target is the GameObject that caused the original trigger event (e.g. any object entering a StayTrigger). The source is the MyceliumPlayer that the trigger event comes from (e.g. the Player that triggered an InputTrigger).
+Activators have **targets** and **sources**. The target is the GameObject that caused the original trigger event (e.g. any object entering a StayTrigger). The source is the Player that the trigger event comes from (e.g. the Player that triggered an InputTrigger).
 
 There are 4 types of Activators: GenericActivator, TargetActivator, MathActivator, and HostActivator. They share some basic functionality (namely the logic checks), but perform vastly different actions.
 
