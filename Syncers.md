@@ -26,7 +26,7 @@ Syncs an integer value that is intended to represent a health value. Can referen
 | Variable | Definition | Type |
 | --- | --- | --- |
 | `maxHealth` | The maximum value `health` can reach. | integer (-2,147,483,648 to 2,147,483,647) |
-| `health` | The current health value, and also the value that the Syncer is designed to sync. | integer (-2,147,483,648 to 2,147,483,647) |
+| `health` | The current health value, and also the value that the Syncer is designed to sync. Actual minimum value is 0, and actual maximum value is `maxHealth`. | integer (-2,147,483,648 to 2,147,483,647) |
 | `healthDisplays` | The list of ValueDisplays that will be updated whenever the value of `health` changes. | ValueDisplay[] (multiple values allowed) |
 | `OnDamaged` | The list of Activators that will be activated whenever the value of `health` decreases. Activators will be given a target (the object this Syncer is attached to), but no source. | Activator[] (multiple values allowed) |
 | `OnHealed` | The list of Activators that will be activated whenever the value of `health` increases. Activators will be given a target (the object this Syncer is attached to), but no source. | Activator[] (multiple values allowed) |
