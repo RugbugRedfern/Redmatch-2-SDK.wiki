@@ -38,7 +38,7 @@ It will first execute after `initialDelay` seconds, then execute again every `re
 
 
 # ExitTrigger
-This Trigger will execute when an object/player leaves the attached Collider. The Collider must be marked as "Trigger".
+This Trigger will execute when an object/player leaves the attached Collider. The Collider must be marked as "Is Trigger".
 
 **Target**: The Player object / ObjectSyncer that exits this trigger.
 
@@ -61,7 +61,7 @@ This Trigger will execute when it is dealt damage by any player. Syncs over the 
 
 
 # PlayerGotKillTrigger
-This Trigger will execute when any player gets a kill.
+This Trigger will execute when any Player gets a kill.
 
 **Target**: None.
 
@@ -69,7 +69,7 @@ This Trigger will execute when any player gets a kill.
 
 
 # PlayerDiedTrigger
-This Trigger will execute when any player dies.
+This Trigger will execute when any Player dies.
 
 **Target**: None.
 
@@ -77,11 +77,21 @@ This Trigger will execute when any player dies.
 
 
 # InputTrigger
-This Trigger, by default, will execute when any player presses/holds/releases the given key / axis. It is a unique Trigger in the fact that it can be set to not sync (only take local inputs), or only send inputs to (and only execute on) the host player.
+This Trigger, by default, will execute when any Player presses/holds/releases the given key / axis. It is a unique Trigger in the fact that it can be set to not sync (only take local inputs), or only send inputs to (and only execute on) the host Player.
 
 **Target**: The object of the Player that presses / holds / releases the given input.
 
 **Source**: The Player that presses / holds / releases the given input.
+
+| Variable | Definition | Type |
+| --- | --- | --- |
+| `sync` | Whether or not to send executions to other Players. If false, only your inputs will cause executions. | bool (true or false) |
+| `hostOnly` | Whether or not to send executions only to the host Player; i.e., when true (and you are not the host Player), your inputs will not cause local executions, but instead will cause executions for the host Player. Only applies when `sync` is true. | bool (true or false) |
+| `useAxisInput` | Whether or not to switch the input mode to use axis inputs rather than key inputs (axis inputs can be negative and positive, e.g. mouse scroll wheel). | bool (true or false) |
+| `inputKey` | The input key that will cause an execution when pressed / held / released. Only works if `useAxisInput` is false. | InputTriggerKey: forward, backward, left, right, jump, interact, pushToTalk, upgradeUp, upgradeDown, buyUpgrade, shoot, aim, melee, reload, flashlight, sprint, scoreboard, nextWeapon, previousWeapon, item1, item2, item3, item4, item5, hideUI, grappleLeft, grappleRight, restartTimeTrial, altEscapeMenu |
+| `inputAxis` | The input axis that will cause an execution when pressed / held / released. Note than an axis going from -1 to 1 will not count as being pressed or held (e.g. Moving the mouse down, then immediately moving the mouse up will not count as pressed / released for MouseX or MouseY). Only works if `useAxisInput` is true. | InputTriggerAxis: MouseX, MouseY, MouseScrollWheel |
+| `inputType` | The type of input change that will cause an execution. Works for key and axis input modes. | InputTriggerType: Pressed, Held, Released |
+| `repeatDelay` | The amount of time between each execution while a key / axis is held down, if `inputType` is Held. | float (decimal value) |
 
 
 # MapLoadedTrigger
@@ -93,7 +103,7 @@ This Trigger will execute when the map is fully loaded.
 
 
 # GameEndedTrigger
-This Trigger will execute when the match ends and the match end screen and leaderboard is displayed.
+This Trigger will execute when the match ends, and the match end screen and leaderboard are displayed.
 
 **Target**: None.
 
