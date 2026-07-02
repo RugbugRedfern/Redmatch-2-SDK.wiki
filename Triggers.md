@@ -10,7 +10,7 @@ There are 11 types of Triggers: EnterTrigger, StayTrigger, ExitTrigger, Damageab
 
 | Variable | Definition | Type |
 | --- | --- | --- |
-| `activators` | The list of Activators to activate whenever a trigger execution occurs. | Activator[] (multiple values allowed) |
+| `Activators` | The list of Activators to activate whenever a trigger execution occurs. | Activator list |
 
 # EnterTrigger <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Trigger/EnterTrigger.cs)</sub></sub></sup>
 This Trigger will execute when a player / object enters the attached Collider. The Collider must be marked as "Trigger".
@@ -29,12 +29,12 @@ It will first execute after `initialDelay` seconds, then execute again every `re
 **Source**: The Player that is within this trigger. No source is given if an object enters the trigger.
 
 > [!NOTE]
-> Every `repeatDelay` seconds, this will execute once per Player object / ObjectSyncer within the trigger.
+> Every `Repeat Delay` seconds, this will execute once per Player object / ObjectSyncer within the trigger.
 
 | Variable | Definition | Type |
 | --- | --- | --- |
-| `initialDelay` | Per object within the trigger, how long (in seconds) before the first execution occurs. Objects that leave the trigger before the delay is over will not cause an execution. | float (decimal value) |
-| `repeatDelay` | How often (in seconds) executions should happen per object within the trigger. The Trigger's actual repeat delay can only go to a minimum of 0.01s (as such, `repeatDelay` values below this will not work) | float (decimal value) |
+| `Initial Delay` | Per object within the trigger, how long (in seconds) before the first execution occurs. Objects that leave the trigger before the delay is over will not cause an execution. | decimal value |
+| `Repeat Delay` | How often (in seconds) executions should happen per object within the trigger. The Trigger's actual repeat delay can only go to a minimum of 0.01s (as such, `Repeat Delay` values below this will not work) | decimal value |
 
 
 # ExitTrigger <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Trigger/ExitTrigger.cs)</sub></sub></sup>
@@ -57,7 +57,7 @@ This Trigger will execute when it is dealt damage by any player. Syncs over the 
 
 | Variable | Definition | Type |
 | --- | --- | --- |
-| `minimumDamage` | Minimum amount of damage needed to be dealt to cause an execution. | float (decimal value) |
+| `Minimum Damage` | Minimum amount of damage needed to be dealt to cause an execution. | decimal value |
 
 
 # PlayerGotKillTrigger <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Trigger/PlayerGotKillTrigger.cs)</sub></sub></sup>
@@ -85,13 +85,13 @@ This Trigger, by default, will execute when any Player presses/holds/releases th
 
 | Variable | Definition | Type |
 | --- | --- | --- |
-| `sync` | Whether or not to send executions to other Players. If false, only your inputs will cause executions. | bool (true or false) |
-| `hostOnly` | Whether or not to send executions only to the host Player; i.e., when true (and you are not the host Player), your inputs will not cause local executions, but instead will cause executions for the host Player. Only applies when `sync` is true. | bool (true or false) |
-| `useAxisInput` | Whether or not to switch the input mode to use axis inputs rather than key inputs (axis inputs can be negative and positive, e.g. mouse scroll wheel). | bool (true or false) |
-| `inputKey` | The input key that will cause an execution when pressed / held / released. Only works if `useAxisInput` is false. | InputTriggerKey: forward, backward, left, right, jump, interact, pushToTalk, upgradeUp, upgradeDown, buyUpgrade, shoot, aim, melee, reload, flashlight, sprint, scoreboard, nextWeapon, previousWeapon, item1, item2, item3, item4, item5, hideUI, grappleLeft, grappleRight, restartTimeTrial, altEscapeMenu |
-| `inputAxis` | The input axis that will cause an execution when pressed / held / released. Note than an axis going from -1 to 1 will not count as being pressed or held (e.g. Moving the mouse down, then immediately moving the mouse up will not count as pressed / released for MouseX or MouseY). Only works if `useAxisInput` is true. | InputTriggerAxis: MouseX, MouseY, MouseScrollWheel |
-| `inputType` | The type of input change that will cause an execution. Works for key and axis input modes. | InputTriggerType: Pressed, Held, Released |
-| `repeatDelay` | The amount of time between each execution while a key / axis is held down, if `inputType` is Held. | float (decimal value) |
+| `Sync` | Whether or not to send executions to other Players. If false, only your inputs will cause executions. | true or false |
+| `Host Only` | Whether or not to send executions only to the host Player; i.e., when true (and you are not the host Player), your inputs will not cause local executions, but instead will cause executions for the host Player. Only applies when `Sync` is true. | true or false |
+| `Use Axis Input` | Whether or not to switch the input mode to use axis inputs rather than key inputs (axis inputs can be negative and positive, e.g. mouse scroll wheel). | true or false |
+| `Input Key` | The input key that will cause an execution when pressed / held / released. Only works if `Use Axis Input` is false. | Possible values: forward, backward, left, right, jump, interact, pushToTalk, upgradeUp, upgradeDown, buyUpgrade, shoot, aim, melee, reload, flashlight, sprint, scoreboard, nextWeapon, previousWeapon, item1, item2, item3, item4, item5, hideUI, grappleLeft, grappleRight, restartTimeTrial, altEscapeMenu |
+| `Input Axis` | The input axis that will cause an execution when pressed / held / released. Note than an axis going from -1 to 1 will not count as being pressed or held (e.g. Moving the mouse down, then immediately moving the mouse up will not count as pressed / released for MouseX or MouseY). Only works if `Use Axis Input` is true. | Possible values: MouseX, MouseY, MouseScrollWheel |
+| `Input Type` | The type of input change that will cause an execution. Works for key and axis input modes. | Possible values: Pressed, Held, Released |
+| `Repeat Delay` | The amount of time between each execution while a key / axis is held down, if `Input Type` is Held. | decimal value |
 
 
 # MapLoadedTrigger <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Trigger/MapLoadedTrigger.cs)</sub></sub></sup>
