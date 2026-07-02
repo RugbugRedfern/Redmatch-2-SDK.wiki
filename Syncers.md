@@ -10,17 +10,17 @@ There are 5 types of Syncers: AnimatorSyncer, GameObjectSyncer, HealthSyncer, In
 | `sync` | Whether or not this Syncer's state should be synced across the network. Set to false to not sync, and only use local values. | bool (true or false) |
 | `serverOnly` ('Host Only') | Whether or not this Syncer's state should only be controllable & modifiable by the host Player. If false, all players can change the Syncer's state - excluding the RigidbodySyncer, which has different behaviour noted in its section. | bool (true or false) |
 
-# AnimatorSyncer
+# AnimatorSyncer <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Sync/AnimatorSyncer.cs)</sub></sub></sup>
 Syncs the state of an Animator component that is attached to the same object. The syncing applies for variables, as well as the overall state of the Animator.
 
 | Variable | Definition | Type |
 | --- | --- | --- |
 | `desyncProtection` | Defaults to true. Whether or not to enable desync protection. Desync protection will occasionally update all players with the current state of the Animator, to ensure there will be no accidental desynchronisation. This has an extremely small impact on network usage, so it's generally recommended to keep it on. | bool (true or false) |
 
-# GameObjectSyncer
+# GameObjectSyncer <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Sync/GameObjectSyncer.cs)</sub></sub></sup>
 Syncs the active state of the object the Syncer is attached to, i.e. when the object is enabled / disabled. Not recommended for use if an Animator is already controlling the object's active state.
 
-# HealthSyncer
+# HealthSyncer <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Sync/HealthSyncer.cs)</sub></sub></sup>
 Syncs an integer value that is intended to represent a health value. Can reference ValueDisplays to show the health, or reference Activators in order to activate them when certain events happen.
 
 | Variable | Definition | Type |
@@ -32,7 +32,7 @@ Syncs an integer value that is intended to represent a health value. Can referen
 | `OnHealed` | The list of Activators that will be activated whenever the value of `health` increases. Activators will be given a target (the object this Syncer is attached to), but no source. | Activator[] (multiple values allowed) |
 | `OnDied` | The list of Activators that will be activated whenever the value of `health` is set to a value of 0 or lower. Activators will be given a target (the object this Syncer is attached to), but no source. Note that, while this is named `OnDied`, the HealthSyncer does not permanently die or get destroyed in any way. | Activator[] (multiple values allowed) |
 
-# IntSyncer
+# IntSyncer <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Sync/IntSyncer.cs)</sub></sub></sup>
 Syncs an integer value that has no maximum or minimum value (besides the technical limit of -2,147,483,648 to 2,147,483,647). Can reference ValueDisplays to show the value, or reference Activators in order to activate them when certain events happen.
 
 | Variable | Definition | Type |
@@ -42,7 +42,7 @@ Syncs an integer value that has no maximum or minimum value (besides the technic
 | `OnSet` | The list of Activators that will be activated whenever the Syncer's value is set in any way. Activators will be given a target (the object this Syncer is attached to), but no source. | Activator[] (multiple values allowed) |
 | `OnChanged` | The list of Activators that will be activated whenever the Syncer's value is changed by a GenericActivator (a SetValue operation will not cause any activations). Activators will be given a target (the object this Syncer is attached to), but no source. | Activator[] (multiple values allowed) |
 
-# RigidbodySyncer
+# RigidbodySyncer <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Sync/RigidbodySyncer.cs)</sub></sub></sup>
 Syncs the position and/or rotation of the object the Syncer is attached to. The host Player always has control over a RigidbodySyncer if `sync` is enabled. Has a special interact with the shared `serverOnly` value: If `sync` is true and `serverOnly` is false, this Syncer will still be handled by the host Player, but TargetActivator teleports from non-host players will be functional. Note that this feature is highly affected by ping - only use it if you know what you are doing!
 
 | Variable | Definition | Type |

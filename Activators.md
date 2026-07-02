@@ -104,7 +104,7 @@ If the HostActivator is triggered by a non-host Player, nothing will happen.
 | `customWinTeam` | If doDynamicTeamWinLogic is false (and custom win logic is running), this will be used as the winning team. | Team: Red, Blue, Yellow, Green, Infected, Survivor |
 | `draw` | When running team custom win logic, whether or not to call a draw. If this value is true, it overrides all other dynamic team win logic. | bool (true or false) |
 
-# ValueSource  <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Internal/Scripts/Activator.cs)</sub></sub></sup>
+# ValueSource <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Internal/Scripts/Activator.cs)</sub></sub></sup>
 Used by all Activators for conditional logic, as well as the MathActivator for calculations. Used as a way to get an integer (non-decimal number) value from certain sources, including a constant value, IntSyncer, HealthSyncer, room info, and the Activator's source. It can also be used to set values (such as in MathActivator calculations), but this is less common.
 
 | Variable | Definition | Type |
@@ -122,7 +122,7 @@ ActionData is a type of data used in GenericActivators, which tells the logic wh
 
 There are 3 types of ActionData: AnimatorActionData, HealthSyncerActionData, and IntSyncerActionData.
 
-## AnimatorActionData
+## AnimatorActionData <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Activators/GenericActivator.cs)</sub></sub></sup>
 
 Contains data relating to modifying the state of AnimatorSyncers.
 
@@ -135,7 +135,7 @@ Contains data relating to modifying the state of AnimatorSyncers.
 | `intValue` | The value to be used (if modifying an int value). | integer (-2,147,483,648 to 2,147,483,647) |
 | `boolValue` | The value to be used (if modifying a bool value). | bool (true or false) |
 
-## HealthSyncerActionData
+## HealthSyncerActionData <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Activators/GenericActivator.cs)</sub></sub></sup>
 
 Contains data relating to modifying the state of HealthSyncers.
 
@@ -145,7 +145,7 @@ Contains data relating to modifying the state of HealthSyncers.
 | `actionType` | The type of action to be performed. | HealthSyncerActionType: ChangeValue, SetValue, DynamicFromDamageableTrigger |
 | `amount` | The value to be used. | integer (-2,147,483,648 to 2,147,483,647) |
 
-## IntSyncerActionData
+## IntSyncerActionData <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Activators/GenericActivator.cs)</sub></sub></sup>
 
 Contains data relating to modifying the state of IntSyncers.
 
