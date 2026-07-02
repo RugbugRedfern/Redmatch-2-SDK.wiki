@@ -12,7 +12,7 @@ There are 11 types of Triggers: EnterTrigger, StayTrigger, ExitTrigger, Damageab
 | --- | --- | --- |
 | `activators` | The list of Activators to activate whenever a trigger execution occurs. | Activator[] (multiple values allowed) |
 
-# EnterTrigger
+# EnterTrigger <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Trigger/EnterTrigger.cs)</sub></sub></sup>
 This Trigger will execute when a player / object enters the attached Collider. The Collider must be marked as "Trigger".
 
 **Target**: The Player object / ObjectSyncer that enters this trigger.
@@ -20,7 +20,7 @@ This Trigger will execute when a player / object enters the attached Collider. T
 **Source**: The Player that enters this trigger. No source is given if an object enters the trigger.
 
 
-# StayTrigger
+# StayTrigger <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Trigger/StayTrigger.cs)</sub></sub></sup>
 This Trigger will execute when an object/player stays within the attached Collider. The Collider must be marked as "Trigger".
 It will first execute after `initialDelay` seconds, then execute again every `repeatDelay` seconds, at a minimum of every 0.01 seconds.
 
@@ -37,7 +37,7 @@ It will first execute after `initialDelay` seconds, then execute again every `re
 | `repeatDelay` | How often (in seconds) executions should happen per object within the trigger. The Trigger's actual repeat delay can only go to a minimum of 0.01s (as such, `repeatDelay` values below this will not work) | float (decimal value) |
 
 
-# ExitTrigger
+# ExitTrigger <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Trigger/ExitTrigger.cs)</sub></sub></sup>
 This Trigger will execute when an object/player leaves the attached Collider. The Collider must be marked as "Is Trigger".
 
 **Target**: The Player object / ObjectSyncer that exits this trigger.
@@ -45,7 +45,7 @@ This Trigger will execute when an object/player leaves the attached Collider. Th
 **Source**: The Player that exits this trigger. No source is given if an object exits the trigger.
 
 
-# DamageableTrigger
+# DamageableTrigger <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Trigger/DamageableTrigger.cs)</sub></sub></sup>
 This Trigger will execute when it is dealt damage by any player. Syncs over the network, and requires a MyceliumIdentity on the same object the Trigger is placed on.
 
 **Target**: The object of the Player that deals damage to this Trigger.
@@ -60,7 +60,7 @@ This Trigger will execute when it is dealt damage by any player. Syncs over the 
 | `minimumDamage` | Minimum amount of damage needed to be dealt to cause an execution. | float (decimal value) |
 
 
-# PlayerGotKillTrigger
+# PlayerGotKillTrigger <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Trigger/PlayerGotKillTrigger.cs)</sub></sub></sup>
 This Trigger will execute when any Player gets a kill.
 
 **Target**: None.
@@ -76,7 +76,7 @@ This Trigger will execute when any Player dies.
 **Source**: The Player that dies.
 
 
-# InputTrigger
+# InputTrigger <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Trigger/InputTrigger.cs)</sub></sub></sup>
 This Trigger, by default, will execute when any Player presses/holds/releases the given key / axis. It is a unique Trigger in the fact that it can be set to not sync (only take local inputs), or only send inputs to (and only execute on) the host Player.
 
 **Target**: The object of the Player that presses / holds / releases the given input.
@@ -94,7 +94,7 @@ This Trigger, by default, will execute when any Player presses/holds/releases th
 | `repeatDelay` | The amount of time between each execution while a key / axis is held down, if `inputType` is Held. | float (decimal value) |
 
 
-# MapLoadedTrigger
+# MapLoadedTrigger <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Trigger/MapLoadedTrigger.cs)</sub></sub></sup>
 This Trigger will execute when the map is fully loaded.
 
 **Target**: None.
@@ -102,7 +102,7 @@ This Trigger will execute when the map is fully loaded.
 **Source**: None.
 
 
-# GameEndedTrigger
+# GameEndedTrigger <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Trigger/GameEndedTrigger.cs)</sub></sub></sup>
 This Trigger will execute when the match ends, and the match end screen and leaderboard are displayed.
 
 **Target**: None.
@@ -110,7 +110,7 @@ This Trigger will execute when the match ends, and the match end screen and lead
 **Source**: None.
 
 
-# TimeTrialStartedTrigger
+# TimeTrialStartedTrigger <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Trigger/TimeTrialStartedTrigger.cs)</sub></sub></sup>
 This Trigger will execute when a time trial is started.
 
 **Target**: The object of the Player that starts the time trial.
@@ -118,7 +118,7 @@ This Trigger will execute when a time trial is started.
 **Source**: The Player that starts the time trial.
 
 
-# TimeTrialFinishedTrigger
+# TimeTrialFinishedTrigger <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Trigger/TimeTrialFinishedTrigger.cs)</sub></sub></sup>
 This Trigger will execute when a time trial is finished.
 
 **Target**: The object of the Player that finishes the time trial.
