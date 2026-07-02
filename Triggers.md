@@ -68,7 +68,7 @@ This Trigger will execute when any Player gets a kill.
 **Source**: The Player that gets the kill.
 
 
-# PlayerDiedTrigger
+# PlayerDiedTrigger <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Trigger/PlayerDiedTrigger.cs)</sub></sub></sup>
 This Trigger will execute when any Player dies.
 
 **Target**: None.
