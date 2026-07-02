@@ -20,7 +20,7 @@ There are 4 types of Activators: GenericActivator, TargetActivator, MathActivato
 > [!NOTE]
 > When an Activator is disabled, it will still run as normal, unless `actionDelay` is higher than zero. If it gets re-enabled, all delayed activations will happen at their designated time - i.e., if it is re-enabled after more than <`actionDelay`> seconds, all delayed activations will trigger at once.
 
-# Generic Activator
+# Generic Activator <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Activators/GenericActivator.cs)</sub></sub></sup>
 The general purpose Activator, which has a variety of actions that interact with Syncers and other Activators in simple ways. Use it to enable/disable objects, trigger other Activators, modify HealthSyncers/IntSyncers, or set Animator parameters.
 
 | Variable | Definition | Type |
@@ -36,7 +36,7 @@ The general purpose Activator, which has a variety of actions that interact with
 | `healthSyncerActions` | The list of HealthSyncer actions to be performed. | [HealthSyncerActionData](#healthsynceractiondata)[] (multiple values allowed) |
 | `intSyncerActions` | The list of IntSyncer actions to be performed. | [IntSyncerActionData](#intsynceractiondata)[] (multiple values allowed) |
 
-# Target Activator
+# Target Activator <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Activators/TargetActivator.cs)</sub></sub></sup>
 This Activator specifically acts on a given target. It can be set to Dynamic mode to use the Activator target, or Preset mode to use a specific object.
 
 | Variable | Definition | Type |
@@ -55,13 +55,13 @@ This Activator specifically acts on a given target. It can be set to Dynamic mod
 | `useTeleportLocationRotation` | If true, the teleportee's rotation will be set to the rotation of the teleport destination. | bool (true or false) |
 | `keepOffsetWhenTeleporting` | If true, the teleport destination will be offset by the relative positional offset between the teleportee and this TargetActivator. | bool (true or false) |
 
-# Math Activator
+# Math Activator <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Activators/MathActivator.cs)</sub></sub></sup>
 This Activator runs special calculations that take two input values from a ValueSource, run a specific operation, and then outputs to a HealthSyncer or IntSyncer.
 | Variable | Definition | Type |
 | --- | --- | --- |
 | `calculations` | The list of calculations to run when activated. Calculations are run top to bottom (higher ones run first). | [MathCalculation](#mathcalculation)[] (multiple values allowed) |
 
-## MathCalculation
+## MathCalculation <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Activators/MathActivator.cs)</sub></sub></sup>
 Contains info on a calculation, namely the inputs, output, and what operation to run.
 | Variable | Definition | Type |
 | --- | --- | --- |
@@ -70,7 +70,7 @@ Contains info on a calculation, namely the inputs, output, and what operation to
 | `secondValue` | The second value to be used. | [ValueSource](#valuesource) |
 | `output` | What to output to. Only IntSyncer and HealthSyncer values are valid for outputs. | [ValueSource](#valuesource) |
 
-### CalculationType
+### CalculationType <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Activators/MathActivator.cs)</sub></sub></sup>
 Each calculation type runs a specific operation, and they come in several different categories.
 | Calculation Category | Calculation Type | Definition |
 | --- | --- | --- |
@@ -92,7 +92,7 @@ Each calculation type runs a specific operation, and they come in several differ
 | | `BooleanNOR` | Boolean NOT OR operation. If first or second are true, output false. Otherwise, output true. |
 | | `BooleanXNOR` | Boolean EXCLUSIVE NOT OR operation. If only first is true, or only second is true, output false. Otherwise, output true. |
 
-# HostActivator
+# HostActivator <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Activators/HostActivator.cs)</sub></sub></sup>
 This Activator runs special logic that can only be executed by the host Player, and currently only includes custom win logic.
 If the HostActivator is triggered by a non-host Player, nothing will happen.
 | Variable | Definition | Type |
@@ -104,7 +104,7 @@ If the HostActivator is triggered by a non-host Player, nothing will happen.
 | `customWinTeam` | If doDynamicTeamWinLogic is false (and custom win logic is running), this will be used as the winning team. | Team: Red, Blue, Yellow, Green, Infected, Survivor |
 | `draw` | When running team custom win logic, whether or not to call a draw. If this value is true, it overrides all other dynamic team win logic. | bool (true or false) |
 
-# ValueSource
+# ValueSource  <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Internal/Scripts/Activator.cs)</sub></sub></sup>
 Used by all Activators for conditional logic, as well as the MathActivator for calculations. Used as a way to get an integer (non-decimal number) value from certain sources, including a constant value, IntSyncer, HealthSyncer, room info, and the Activator's source. It can also be used to set values (such as in MathActivator calculations), but this is less common.
 
 | Variable | Definition | Type |
