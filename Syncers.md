@@ -8,7 +8,7 @@ There are 5 types of Syncers: AnimatorSyncer, GameObjectSyncer, HealthSyncer, In
 | Variable | Definition | Type |
 | --- | --- | --- |
 | `sync` | Whether or not this Syncer's state should be synced across the network. Set to false to not sync, and only use local values. | bool (true or false) |
-| `serverOnly` ('Host Only') | Whether or not this Syncer's state should only be controllable & modifiable by the host Player. If false, all players can change the Syncer's state - excluding the RigidbodySyncer, which has different behaviour noted in its section. | bool (true or false) |
+| `serverOnly` ('Host Only') | Whether or not this Syncer's state should only be modifiable by the host Player. If false, all players can change the Syncer's state - excluding the RigidbodySyncer, which has different behaviour noted in its section. | bool (true or false) |
 
 # AnimatorSyncer <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Sync/AnimatorSyncer.cs)</sub></sub></sup>
 Syncs the state of an Animator component that is attached to the same object. The syncing applies for variables, as well as the overall state of the Animator.
