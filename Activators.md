@@ -1,3 +1,5 @@
+<img src="images/Global/Icons/Activator Icon.png" alt="drawing" width="128"/>
+
 Activators are the main functional components in the SDK. When one is activated by a Trigger or Activator, it will first run several logic checks. 
 If these checks pass, the Activator moves on to performing actions specific to the Activator.
 
