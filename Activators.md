@@ -105,7 +105,7 @@ If the HostActivator is triggered by a non-host Player, nothing will happen.
 | `draw` | When running team custom win logic, whether or not to call a draw. If this value is true, it overrides all other dynamic team win logic. | bool (true or false) |
 
 # ValueSource <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Internal/Scripts/Activator.cs)</sub></sub></sup>
-Used by all Activators for conditional logic, as well as the MathActivator for calculations. Used as a way to get an integer (non-decimal number) value from certain sources, including a constant value, IntSyncer, HealthSyncer, room info, and the Activator's source. It can also be used to set values (such as in MathActivator calculations), but this is less common.
+Used by all Activators for conditional logic, as well as the MathActivator for calculations. Used as a way to get an integer (whole number) value from certain sources, including a constant value, IntSyncer, HealthSyncer, room info, and the Activator's source. It can also be used to set values (such as in MathActivator calculations), but this is less common.
 
 | Variable | Definition | Type |
 | --- | --- | --- |

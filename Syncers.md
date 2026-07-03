@@ -25,8 +25,8 @@ Syncs a number value that is intended to represent a health value. Can reference
 
 | Variable | Definition | Type |
 | --- | --- | --- |
-| `Max Health` | The maximum value `health` can reach. | non-decimal number (-2,147,483,648 to 2,147,483,647) |
-| `Health` | The current health value, and also the value that the Syncer is designed to sync. Actual minimum value is 0, and actual maximum value is `Max Health`. | non-decimal number (-2,147,483,648 to 2,147,483,647) |
+| `Max Health` | The maximum value `health` can reach. | whole number (-2,147,483,648 to 2,147,483,647) |
+| `Health` | The current health value, and also the value that the Syncer is designed to sync. Actual minimum value is 0, and actual maximum value is `Max Health`. | whole number (-2,147,483,648 to 2,147,483,647) |
 | `Health Displays` | The list of ValueDisplays that will be updated whenever the value of `health` changes. | ValueDisplay list |
 | `On Damaged` | The list of Activators that will be activated whenever the value of `Health` decreases. Activators will be given a target (the object this Syncer is attached to), but no source. | Activator list |
 | `On Healed` | The list of Activators that will be activated whenever the value of `Health` increases. Activators will be given a target (the object this Syncer is attached to), but no source. | Activator list |
@@ -37,7 +37,7 @@ Syncs a number value that has no maximum or minimum value (besides the technical
 
 | Variable | Definition | Type |
 | --- | --- | --- |
-| `Starting Value` | What number the value is set to by default. | non-decimal number (-2,147,483,648 to 2,147,483,647) |
+| `Starting Value` | What number the value is set to by default. | whole number (-2,147,483,648 to 2,147,483,647) |
 | `Value Displays` | The list of ValueDisplays that will be updated whenever the Syncer's value changes. | ValueDisplay list |
 | `On Set` | The list of Activators that will be activated whenever the Syncer's value is set in any way. Activators will be given a target (the object this Syncer is attached to), but no source. | Activator list |
 | `On Changed` | The list of Activators that will be activated whenever the Syncer's value is changed by a GenericActivator (a SetValue operation will not cause any activations). Activators will be given a target (the object this Syncer is attached to), but no source. | Activator list |
