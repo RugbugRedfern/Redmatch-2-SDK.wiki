@@ -2,7 +2,7 @@ Triggers are the components that allow players and the game itself to interact w
 
 Triggers pass on a **target** and **source** to each Activator they activate, where the target is the GameObject that caused the original trigger execution (e.g. any object entering a StayTrigger). The source is the Player that the trigger execution comes from (e.g. the Player that executed an InputTrigger). Some triggers may leave the target and source empty (e.g. the MapLoadedTrigger), some may only give a source (e.g. the PlayerDiedTrigger), and some may only give a target (e.g. the StayTrigger, when a non-player object is staying).
 
-Some triggers (e.g. the DamageableTrigger) may pass on extra info (in this case, the damage dealt) to each Activator. This extra info will also be passed on to Activators activated by a GenericActivator.
+Some triggers (e.g. the DamageableTrigger) may pass on extra info (in this case, the damage dealt) to each Activator. This extra info will also be passed on to Activators activated by a GenericActivator. However, GenericActivators will not pass the source on to other Activators, which may cause unexpected behaviour with some conditional logic.
 
 There are 11 types of Triggers: EnterTrigger, StayTrigger, ExitTrigger, DamageableTrigger, PlayerGotKillTrigger, PlayerDiedTrigger, InputTrigger, MapLoadedTrigger, GameEndedTrigger, TimeTrialStartedTrigger, and TimeTrialFinishedTrigger.
 
