@@ -2,7 +2,7 @@ Triggers are the components that allow players and the game itself to interact w
 
 Triggers pass on a **target** and **source** to each Activator they activate, where the target is the GameObject that caused the original trigger execution (e.g. any object entering a StayTrigger). The source is the Player that the trigger execution comes from (e.g. the Player that executed an InputTrigger). Some triggers may leave the target and source empty (e.g. the MapLoadedTrigger), some may only give a source (e.g. the PlayerDiedTrigger), and some may only give a target (e.g. the StayTrigger, when a non-player object is staying).
 
-Some triggers (e.g. the DamageableTrigger) may pass on extra info (in this case, the damage dealt) to each Activator. Note that this extra info will only be given to Activators directly activated by the Trigger, and not to Activators activated by a GenericActivator.
+Some triggers (e.g. the DamageableTrigger) may pass on extra info (in this case, the damage dealt) to each Activator. This extra info will also be passed on to Activators activated by a GenericActivator.
 
 There are 11 types of Triggers: EnterTrigger, StayTrigger, ExitTrigger, DamageableTrigger, PlayerGotKillTrigger, PlayerDiedTrigger, InputTrigger, MapLoadedTrigger, GameEndedTrigger, TimeTrialStartedTrigger, and TimeTrialFinishedTrigger.
 
@@ -11,6 +11,7 @@ There are 11 types of Triggers: EnterTrigger, StayTrigger, ExitTrigger, Damageab
 | Variable | Definition | Type |
 | --- | --- | --- |
 | `Activators` | The list of Activators to activate whenever a trigger execution occurs. | Activator list |
+| `Cooldown` | How long before the Trigger can be executed again. | decimal value |
 
 # EnterTrigger <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Trigger/EnterTrigger.cs)</sub></sub></sup>
 This Trigger will execute when a player / object enters the attached Collider. The Collider must be marked as "Is Trigger".
@@ -52,12 +53,14 @@ This Trigger will execute when it takes damage from any player. Syncs over the n
 
 **Source**: The Player that deals damage to this Trigger.
 
+**Extra Data**: The amount of damage taken.
+
 > [!NOTE]
 > Shotguns will only one execution per shot, rather than one per pellet.
 
 | Variable | Definition | Type |
 | --- | --- | --- |
-| `Minimum Damage` | Minimum amount of damage needed to be dealt to cause an execution. | decimal value |
+| `Minimum Damage` | Minimum amount of damage needed to be dealt to cause an execution. | integer (-32,768 to 32,767) |
 
 
 # PlayerGotKillTrigger <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Trigger/PlayerGotKillTrigger.cs)</sub></sub></sup>
@@ -124,6 +127,11 @@ This Trigger will execute when a time trial is finished.
 **Target**: The Player object of the player that finishes the time trial.
 
 **Source**: The Player that finishes the time trial.
+
+| Variable | Definition | Type |
+| --- | --- | --- |
+| `Minimum Time` | The minimum amount of time the time trial must be completed within in order to execute the Trigger. | decimal value |
+| `Maximum Time` | The maximum amount of time the time trial must be completed within in order to execute the Trigger. | decimal value |
 
 > [!NOTE]
 > This Trigger will not execute if the Player dies / is killed during the time trial.
