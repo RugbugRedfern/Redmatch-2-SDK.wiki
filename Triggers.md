@@ -1,3 +1,5 @@
+# <img src="images/Global/Icons/Trigger Icon.png" alt="drawing" width="28"/> Triggers
+
 Triggers are the components that allow players and the game itself to interact with custom logic via [Activators](https://github.com/RugbugRedfern/Redmatch-2-SDK/wiki/Activators). When one is triggered by its corresponding event (e.g. something entering a StayTrigger), it will cause an "execution", activating all linked Activators from top to bottom (higher ones run first).
 
 Triggers pass on a **target** and **source** to each Activator they activate, where the target is the GameObject that caused the original trigger execution (e.g. any object entering a StayTrigger). The source is the Player that the trigger execution comes from (e.g. the Player that executed an InputTrigger). Some triggers may leave the target and source empty (e.g. the MapLoadedTrigger), some may only give a source (e.g. the PlayerDiedTrigger), and some may only give a target (e.g. the StayTrigger, when a non-player object is staying).

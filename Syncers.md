@@ -1,3 +1,5 @@
+# <img src="images/Global/Icons/Syncer Icon.png" alt="drawing" width="28"/> Syncers
+
 Syncers are components that allow certain parts of custom logic to be reliably and easily synced across the network, so that a map's functionality will work for all connected players. They differ vastly in functionality and can be manipulated by Activators, or even directly by Players (in the case of RigidbodySyncers).
 
 Unlike the Trigger-Activator system (where any Trigger can activate any Activator), different types of Syncers have specific circumstances when they can be modified. Regardless, they are still core to making complex custom maps with proper functionality.
