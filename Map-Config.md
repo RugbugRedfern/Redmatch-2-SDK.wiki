@@ -1,5 +1,5 @@
 # Map Config <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Internal/Exclusive/Editor/MapConfig.cs)</sub></sub></sup>
-The Map Config is where information about the map is stored. It includes technical info (`Bundle Name`), workshop info (`Name`, `Thumbnail`, `Screenshots`), and match setting overrides. This information can all be adjusted to give your map the best appearance on the workshop, as well as forcing match settings to make sure players get the intended map experience.
+The Map Config is where metadata information about the map is stored. It includes technical info (`Bundle Name`), workshop info (`Name`, `Thumbnail`, `Screenshots`), and match setting overrides. This information can all be adjusted to give your map the best appearance on the workshop, as well as forcing match settings to make sure players get the intended map experience.
 
 A Map Config can be created manually by right clicking on the project browser in Unity, and pressing Create > Redmatch 2 > Map Config. It will also be automatically created when making a new map via the top menu, and pressing Redmatch 2 > New Map.
 
