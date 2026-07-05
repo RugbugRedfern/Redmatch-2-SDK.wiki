@@ -1,7 +1,7 @@
 # ValueDisplay <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Internal/Scripts/ValueDisplay.cs)</sub></sub></sup>
 ValueDisplays are components used for displaying one or more values in different formats. They are used in conjunction with an [IntSyncer](https://github.com/RugbugRedfern/Redmatch-2-SDK/wiki/Syncers#intsyncer-c-source) or [HealthSyncer](https://github.com/RugbugRedfern/Redmatch-2-SDK/wiki/Syncers#healthsyncer-c-source) to display that Syncer's value.
 
-IntSyncers will give the ValueDisplay a single value to display, and HealthSyncers will give two values to display.
+IntSyncers will give the ValueDisplay a single value to display (the `value`), and HealthSyncers will give two values to display (the `Health` and `Max Health`).
 
 There are 2 types of ValueDisplays: TextValueDisplay, and FilledImageValueDisplay
 
