@@ -9,7 +9,7 @@ A Map Config can be created manually by right clicking on the project browser in
 | `Name` | The name of the map displayed on the Steam workshop, and in-game. | text value |
 | `Thumbnail` | The thumbnail displayed on the Steam workshop, and in-game. To automatically generate a thumbnail, ensure there is a ThumbnailCamera in the scene, and press the "Generate Thumbnail" button. | Texture |
 | `Screenshots` | The screenshots displayed on the Steam workshop. To automatically generate a screenshot, ensure there is a ScreenshotCamera in the scene, and press the "Generate Screenshot" button. Note that this will add a new screenshot to the list, and will not delete any previous screenshots. | Texture list |
-| `Match Setting Override` | The list of match settings that the map will override. For values that are checkboxes in game, write 'True' or 'False'. Otherwise, write a number. | (MatchSettingOverride)[#matchsettingoverride] list |
+| `Match Setting Override` | The list of match settings that the map will override. For values that are checkboxes in game, write 'True' or 'False'. Otherwise, write a number. | [MatchSettingOverride](#matchsettingoverride) list |
 
 > [!NOTE]
 > There is a limit to how many `Match Setting Override`s there can be at once. However, this limit is fairly high, so it should not be a problem for any reasonable amount of overrides.
