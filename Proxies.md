@@ -9,7 +9,7 @@ Proxies have no shared variables or logic.
 This proxy acts as a stand-in for zones in the King of the Hill gamemode. One is required to be present in the map.
 Multiple KingOfTheHillProxy components are allowed, and this will cause the current KOTH zone to alternate between each proxy periodically. These proxies cannot have the same GameObject names.
 
-KingOfTheHillProxy components have no variables, but the attached GameObject's size determines the size of the KOTH zone.
+KingOfTheHillProxy components have no variables, but the size of the GameObject one is attached to determines the size of the KOTH zone.
 
 It is recommended to use the "KingOfTheHillZone" prefab found within 'Redmatch 2 Custom Map SDK/Toolkit/Prefabs' for convenience.
 
