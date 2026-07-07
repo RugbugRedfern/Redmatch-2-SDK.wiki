@@ -6,9 +6,11 @@ Additionally, there are guidelines that are recommended for mappers to follow (a
 2. Do not include any illegal content within maps. This mainly includes things like doxxing, but extends to any applicable laws.
 3. Do not add any custom logic to give yourself or others an unfair advantage within a map. Anything that allows you to win easier than other players is not allowed. However, you can add in custom logic that allows you or others to have special powers / control over a map (e.g. being able to activate special areas / platforms that are accessible to all players).
 4. Do not add any custom logic to stop specific players from playing the game. This includes locking players in out-of-bounds areas, killing them constantly, etc.
-5. Do not add any custom logic to crash other players' games. Yes, you are easily able to do this, but you will just annoy people and get yourself banned from the Workshop.
+5. Do not add any custom logic to crash other players' games, obstruct UI, or do similar behaviour. Yes, you are easily able to do this, but you will just annoy people and get yourself banned from the Workshop.
 6. Do not add any custom logic to help circumvent any mutes or other restrictions placed on your account.
 7. Do not intentionally add in any custom logic to create potentially damaging content (e.g. flashing lights, extremely loud sounds) without prior warning AND allowing players to opt-out.
+8. No spamming uploads
+9. No content that farms stats
 
 # Guidelines
 1. Do not include any copyrighted content in maps. This will only be an issue if the original copyright holder (e.g. Nintendo, if you are making any Nintendo-themed map) contacts us and wants the content in question taken down. This will mean that we will have to take your map down from the Workshop, but no other punishments will apply for this.
