@@ -1,4 +1,4 @@
-# PostProcessVolumeBuddy <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Data/PostProcessVolumeBuddy.cs)</sub></sub></sup>
+# <img src="images/Global/Icons/Settings Icon.png" alt="drawing" width="28"/> PostProcessVolumeBuddy <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Data/PostProcessVolumeBuddy.cs)</sub></sub></sup>
 The PostProcessVolumeBuddy is a component that allows maps to maintain the most recent post processing settings. The GameObject it is attached to should have a PostProcessVolume attached.
 
 | Variable | Definition | Type |
