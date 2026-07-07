@@ -40,7 +40,7 @@ These values are shown below, and organised together for convenience:
 | `Starting Ammo Multiplier` | How much the player's starting ammo should by multiplied by. Only applies if the 'Infinite Ammo' match setting is disabled. | 2 | 0 | 2 | decimal value |
 | `Magazine Size Multiplier` | How much the player's magazine size should by multiplied by. | 1 | 0.1 | 5 | decimal value |
 | `Upgrade Cabinets` | Whether or not upgrade cabinets should be functional. | True | | | True or False |
-| `Rifle Damage` | How much base damage the Rifle (AK) should deal. | 30 | 0 | 200 | integer |
+| `Rifle Damage` | How much base damage the Rifle should deal. | 30 | 0 | 200 | integer |
 | `Shotgun Damage` | How much base damage the Shotgun should deal. | 150 | 0 | 800 | integer |
 | `Sniper Damage` | How much base damage the Sniper should deal. | 100 | 0 | 200 | integer |
 | `Revolver Damage` | How much base damage the Revolver should deal. | 75 | 0 | 200 | integer |
