@@ -1,8 +1,25 @@
   * [[Home|Home]]
+  * [[Rules and Guidelines|Mapping-Rules-and-Guidelines]]
   * [[Introduction|Introduction]]
     * [[Initial SDK Setup|Introduction#initial-sdk-setup]]
     * [[Creating your own Map|Introduction#creating-your-own-map]]
     * [[Uploading your Map to the Steam Workshop|Introduction#uploading-your-map-to-the-steam-workshop]]
+  * Map Data
+    * <img src="https://raw.githubusercontent.com/wiki/RugbugRedfern/Redmatch-2-SDK/images/Global/Icons/Settings%20Icon.png" alt="drawing" width="14"/> [[MapInfo|MapInfo]]
+    * <img src="https://raw.githubusercontent.com/wiki/RugbugRedfern/Redmatch-2-SDK/images/Global/Icons/Settings%20Icon.png" alt="drawing" width="14"/> [[MapConfig|MapConfig]]
+    * <img src="https://raw.githubusercontent.com/wiki/RugbugRedfern/Redmatch-2-SDK/images/Global/Icons/Settings%20Icon.png" alt="drawing" width="14"/> [[PostProcessVolumeBuddy|PostProcessVolumeBuddy]]
+  * Display / Visual
+    * <img src="https://raw.githubusercontent.com/wiki/RugbugRedfern/Redmatch-2-SDK/images/Global/Icons/Visual%20Icon.png" alt="drawing" width="14"/> [[ValueDisplay|ValueDisplay]]
+      * [[TextValueDisplay|ValueDisplay#textvaluedisplay-c-source]]
+      * [[FilledImageValueDisplay|ValueDisplay#filledimagevaluedisplay-c-source]]
+    * <img src="https://raw.githubusercontent.com/wiki/RugbugRedfern/Redmatch-2-SDK/images/Global/Icons/Utility%20Icon.png" alt="drawing" width="14"/> [[CameraFacingBillboard|CameraFacingBillboard]]
+  * Object
+    * <img src="https://raw.githubusercontent.com/wiki/RugbugRedfern/Redmatch-2-SDK/images/Global/Icons/Proxy%20Icon.png" alt="drawing" width="14"/> [[Spawnpoint|Spawnpoint]]
+    * <img src="https://raw.githubusercontent.com/wiki/RugbugRedfern/Redmatch-2-SDK/images/Global/Icons/Proxy%20Icon.png" alt="drawing" width="14"/> [[Proxies|Proxies]]
+      * [[KingOfTheHillProxy|Proxies#kingofthehillproxy-c-source]]
+      * [[TimeTrialProxy|Proxies#timetrialproxy-c-source]]
+      * [[TimeTrialNodeProxy|Proxies#timetrialnodeproxy-c-source]]
+      * [[UpgradeCabinetProxy|Proxies#upgradecabinetproxy-c-source]]
   * Interaction
     * <img src="https://raw.githubusercontent.com/wiki/RugbugRedfern/Redmatch-2-SDK/images/Global/Icons/Trigger%20Icon.png" alt="drawing" width="14"/> [[Triggers|Triggers]]
       * [[Shared Variables and Logic|Triggers#shared-variables-and-logic]]
