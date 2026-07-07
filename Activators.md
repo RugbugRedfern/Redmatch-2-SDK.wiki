@@ -114,6 +114,9 @@ If the HostActivator is running on a non-Host Player's game, nothing will happen
 | `Custom Win Team` | If `Do Dynamic Team Win Logic` is false (and custom win logic is running), this will be used as the winning team. | Possible values: Red, Blue, Yellow, Green, Infected, Survivor |
 | `Draw` | When running team custom win logic, whether or not to call a draw. If this value is true, it overrides all other dynamic team win logic. | true or false |
 
+> [!NOTE]
+> Custom wins from a HostActivator will not count towards any match win or match loss statistics.
+
 # ValueSource <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Internal/Scripts/Activator.cs)</sub></sub></sup>
 Used by all Activators for conditional logic, as well as the MathActivator for calculations. Used as a way to get an integer (non-decimal number) value from certain sources, including a constant value, IntSyncer, HealthSyncer, room info, and the Activator's source. It can also be used to set values (such as in MathActivator calculations), but this is less common.
 
