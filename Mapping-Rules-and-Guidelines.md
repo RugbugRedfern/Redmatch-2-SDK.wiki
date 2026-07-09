@@ -1,7 +1,7 @@
 In order to keep a reasonable standard within Workshop maps, there are a few rules that a map must follow. Violations of these rules will result in the map being taken down and potentially a ban from uploading content to the Workshop.
 
 # Rules
-1. Do not include any NSFW (pornography, gore, etc.), derogatory, or hateful content
+1. Do not include any NSFW (pornography, gore, etc.), derogatory, or hateful content.
 2. Do not include any illegal content. This includes doxxing, but extends to any applicable laws.
 3. Do not add any functionality to crash the game, obstruct UI, or similar behaviour.
 4. Do not add any functionality to help circumvent any mutes or other restrictions placed on your or another player's account.
