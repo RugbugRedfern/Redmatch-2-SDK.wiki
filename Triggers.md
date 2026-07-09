@@ -1,4 +1,4 @@
-# <img src="images/Global/Icons/Trigger Icon.png" alt="drawing" width="28"/> Triggers
+# <img src="images/Global/Icons/Trigger Icon.png" alt="Icon" width="28"/> Triggers
 
 Triggers are the components that allow players and the game itself to interact with custom logic via [Activators](https://github.com/RugbugRedfern/Redmatch-2-SDK/wiki/Activators). When one is triggered by its corresponding event (e.g. something entering a StayTrigger), it will cause an "execution", activating all linked Activators from top to bottom (higher ones run first).
 
