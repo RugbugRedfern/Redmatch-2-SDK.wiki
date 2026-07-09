@@ -1,4 +1,4 @@
-# <img src="images/Global/Icons/Proxy Icon.png" alt="drawing" width="28"/> Proxies
+# <img src="images/Global/Icons/Proxy Icon.png" alt="Icon" width="28"/> Proxies
 Proxies are components that act as stand-ins for certain in-game elements. They allow you to add in standard functionality to the map, such as upgrade cabinets.
 
 There are 4 types of proxies: KingOfTheHillProxy, TimeTrialProxy, TimeTrialNodeProxy, and UpgradeCabinetProxy.
