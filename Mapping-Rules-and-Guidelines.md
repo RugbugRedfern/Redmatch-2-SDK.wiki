@@ -1,4 +1,4 @@
-In order to keep a reasonable standard within Workshop maps, there are a few rules that a map must follow. Violations of these rules will result in the map being taken down, and potentially a ban from uploading content to the Workshop.
+In order to keep a reasonable standard within Workshop maps, there are a few rules that a map must follow. Violations of these rules will result in the map being taken down and potentially a ban from uploading content to the Workshop.
 Additionally, there are guidelines that are recommended for mappers to follow (and we would greatly appreciate it!), but do not necessarily come with penalties if they are violated.
 
 # Rules
