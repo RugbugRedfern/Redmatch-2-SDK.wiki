@@ -1,4 +1,4 @@
-# <img src="images/Global/Icons/Proxy Icon.png" alt="drawing" width="28"/> Spawnpoint <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Object/Spawnpoint.cs)</sub></sub></sup>
+# <img src="images/Global/Icons/Proxy Icon.png" alt="Icon" width="28"/> Spawnpoint <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Object/Spawnpoint.cs)</sub></sub></sup>
 Spawnpoints are components that act as the locations where players will spawn. When a player is spawning at one, they will use the position of the Spawnpoint, but not the rotation. They can also be configured to work for any gamemode, team modes only, or FFA only.
 
 | Variable | Definition | Type |
