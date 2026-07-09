@@ -1,4 +1,4 @@
-# <img src="images/Global/Icons/Syncer Icon.png" alt="drawing" width="28"/> Syncers
+# <img src="images/Global/Icons/Syncer Icon.png" alt="Icon" width="28"/> Syncers
 
 Syncers are components that allow certain parts of custom logic to be reliably and easily synced across the network, so that a map's functionality will work for all connected players. They differ vastly in functionality and can be manipulated by Activators, or even directly by Players (in the case of RigidbodySyncers).
 
