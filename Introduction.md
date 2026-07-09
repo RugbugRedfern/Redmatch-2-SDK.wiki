@@ -96,7 +96,7 @@ That is all for this section of the guide, congratulations! You can have a look 
 
 # Uploading your Map to the Steam Workshop
 
-If you feel your map is ready for release, you can upload it for others to play through the following steps. Please read the [rules](https://github.com/RugbugRedfern/Redmatch-2-SDK/wiki/Mapping-Rules-and-Guidelines) before uploading:
+Please read the [[rules|Mapping-Rules-and-Guidelines]] before uploading. If you feel your map is ready for release, you can upload it for others to play through the following steps.:
 
 1. Choose "Redmatch 2 > Upload Map to Workshop". Make sure to generate at least 2 screenshots via the config before uploading.
 
