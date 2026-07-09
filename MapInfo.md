@@ -1,4 +1,4 @@
-# <img src="images/Global/Icons/Settings Icon.png" alt="drawing" width="28"/> MapInfo <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Data/MapInfo.cs)</sub></sub></sup>
+# <img src="images/Global/Icons/Settings Icon.png" alt="Icon" width="28"/> MapInfo <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Data/MapInfo.cs)</sub></sub></sup>
 MapInfo is where special gameplay & other functional information about the map is stored. It mainly includes information about the map bounds and height, sun, world camera, and some extra settings.
 
 Unlike MapConfig, MapInfo is a component that can be added to a GameObject, just like any Trigger, Activator, etc. and there should be only one MapInfo in the scene.
