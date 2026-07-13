@@ -3,4 +3,4 @@ The CameraFacingBillboard is a component that causes the attached GameObject to 
 
 | Variable | Definition | Type |
 | --- | --- | --- |
-| `Maintain Size` | Whether or not to maintain the GameObject's size relative to the Camera. If this is set to true, the GameObject will continuously scale up as the Camera gets further away, and vice-versa as it gets closer. | true or false |
+| `Maintain Size` | Whether or not to maintain the GameObject's size relative to the Camera. If this is set to true, the GameObject will continuously scale up as the Camera gets further away, or scale down as it gets closer. | true or false |
