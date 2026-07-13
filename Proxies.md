@@ -6,7 +6,7 @@ There are 4 types of proxies: KingOfTheHillProxy, TimeTrialProxy, TimeTrialNodeP
 Proxies have no shared variables or logic.
 
 # KingOfTheHillProxy <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Object/KingOfTheHillProxy.cs)</sub></sub></sup>
-This proxy acts as a stand-in for zones in the King of the Hill gamemode. One is required to be present in the map.
+This proxy acts as a stand-in for KOTH zones in the King of the Hill gamemode. At least 1 is required to be present in the map.
 Multiple KingOfTheHillProxy components are allowed, and this will cause the current KOTH zone to alternate between each proxy periodically. These proxies cannot have the same GameObject names.
 
 KingOfTheHillProxy components have no variables, but the size of the GameObject one is attached to determines the size of the KOTH zone.
@@ -18,17 +18,17 @@ This proxy acts as a stand-in for time trials, including the starting point and 
 
 Time trials requires at least 2 nodes in order to be valid. These nodes should be in the form of TimeTrialNodeProxy components, attached to child objects of the main TimeTrialProxy. This allows them to be automatically found by the TimeTrialProxy via the "Populate Nodes from Children" button. Additionally, the time requirement must be set for bronze, silver, gold, and platinum medals. Each medal's time requirement cannot be higher than the time requirement for the previous tier of medal (e.g. a time requirement of 3 seconds for silver would be invalid if bronze's time requirement is only 2 seconds). Bronze's time requirement also represents the longest amount of the time the player is allowed to attempt the trial, after which the trial will be forcibly cancelled.
 
-As stated within the editor, the time trial leaderboard will be permanently tied to your map once uploaded to the workshop. If you remove this time trial and create another, the leaderboard will carry over. If you need to reset the leaderboard, you can use the /resetworkshoplb [workshop map id] in chat to reset it.
+The time trial leaderboard will be permanently tied to your map once uploaded to the workshop. If you remove this time trial and create another, the leaderboard will carry over. If you need to reset the leaderboard, you can use the /resetworkshoplb [workshop map id] in chat to reset it.
 
 It is recommended to use the "TimeTrial" prefab found within 'Redmatch 2 Custom Map SDK/Toolkit/Prefabs' for convenience.
 
 | Variable | Definition | Type |
 | --- | --- | --- |
 | `Nodes` | The list of TimeTrialNodeProxy components to be used as the time trial nodes. At least 2 are required. | TimeTrialNodeProxy list |
-| `Platinum Time` | The maximum amount of time the time trial must be completed within to award a platinum medal. | decimal value |
-| `Gold Time` | The maximum amount of time the time trial must be completed within to award a gold medal. | decimal value |
-| `Silver Time` | The maximum amount of time the time trial must be completed within to award a silver medal. | decimal value |
-| `Bronze Time` | The maximum amount of time the time trial must be completed within to award a bronze medal. Also the maximum amount of the trial can be attempted for, after which the time trial will be forcibly cancelled. | decimal value |
+| `Platinum Time` | The maximum amount of time the time trial can be completed within to award a platinum medal. | decimal value |
+| `Gold Time` | The maximum amount of time the time trial can be completed within to award a gold medal. | decimal value |
+| `Silver Time` | The maximum amount of time the time trial can be completed within to award a silver medal. | decimal value |
+| `Bronze Time` | The maximum amount of time the time trial can be completed within to award a bronze medal. Also the maximum amount of time the trial can be attempted for, after which the time trial will be forcibly cancelled. | decimal value |
 
 # TimeTrialNodeProxy <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Object/TimeTrialNodeProxy.cs)</sub></sub></sup>
 This proxy acts as a stand-in for nodes within a time trial course. Each node's visual will be aligned with the forward axis of the proxy. This means that the circular visuals of each node will line up with the blue rotation handle seen within the Unity Editor's "Scene" view.
