@@ -3,7 +3,7 @@ Spawnpoints are components that act as the locations where players will spawn. W
 
 | Variable | Definition | Type |
 | --- | --- | --- |
-| `Spawnpoint Type` | Represents how this spawnpoint should function, namely in what gamemodes it should be active. | Possible values: AnyMode, OnlyFreeForAll, OnlyTeams |
-| `Spawnpoint Team` | If a team mode is active, Team Spawns are enabled for the room, and `Spawnpoint Type` is AnyMode / OnlyTeams, which team should be able to spawn from this Spawnpoint. | Possible values: Red, Blue, Yellow, Green, Infected |
+| `Spawnpoint Type` | Represents how this spawnpoint should function, specifically which gamemodes it should be active in. | Possible values: AnyMode, OnlyFreeForAll, OnlyTeams |
+| `Spawnpoint Team` | If a team mode is active, and Team Spawns are enabled for the room, and `Spawnpoint Type` is AnyMode / OnlyTeams, this determines which team should be able to spawn from this Spawnpoint. | Possible values: Red, Blue, Yellow, Green, Infected |
 
 
