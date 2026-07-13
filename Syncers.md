@@ -27,9 +27,9 @@ Syncs a number value that is intended to represent a health value. Can reference
 
 | Variable | Definition | Type |
 | --- | --- | --- |
-| `Max Health` | The maximum value `health` can reach. | whole number (-2,147,483,648 to 2,147,483,647) |
-| `Health` | The current health value, and also the value that the Syncer is designed to sync. Actual minimum value is 0, and actual maximum value is `Max Health`. | whole number (-2,147,483,648 to 2,147,483,647) |
-| `Health Displays` | The list of ValueDisplays that will be updated whenever the value of `health` changes. | ValueDisplay list |
+| `Max Health` | The maximum value `Health` can reach. | integer (-2,147,483,648 to 2,147,483,647) |
+| `Health` | The current health value, and also the value that the Syncer is designed to sync. Actual minimum value is 0, and actual maximum value is `Max Health`. | integer (-2,147,483,648 to 2,147,483,647) |
+| `Health Displays` | The list of ValueDisplays that will be updated whenever the value of `Health` changes. | ValueDisplay list |
 | `On Damaged` | The list of Activators that will be activated whenever the value of `Health` decreases. Activators will be given a target (the object this Syncer is attached to), but no source. | Activator list |
 | `On Healed` | The list of Activators that will be activated whenever the value of `Health` increases. Activators will be given a target (the object this Syncer is attached to), but no source. | Activator list |
 | `On Died` | The list of Activators that will be activated whenever the value of `Health` is set to a value of 0 or lower. Activators will be given a target (the object this Syncer is attached to), but no source. Note that, while this is named `On Died`, the HealthSyncer does not permanently die or get destroyed in any way. | Activator list |
@@ -39,16 +39,16 @@ Syncs a number value that has no maximum or minimum value (besides the technical
 
 | Variable | Definition | Type |
 | --- | --- | --- |
-| `Starting Value` | What number the value is set to by default. | whole number (-2,147,483,648 to 2,147,483,647) |
+| `Starting Value` | What number the value is set to by default. | integer (-2,147,483,648 to 2,147,483,647) |
 | `Value Displays` | The list of ValueDisplays that will be updated whenever the Syncer's value changes. | ValueDisplay list |
 | `On Set` | The list of Activators that will be activated whenever the Syncer's value is set in any way. Activators will be given a target (the object this Syncer is attached to), but no source. | Activator list |
 | `On Changed` | The list of Activators that will be activated whenever the Syncer's value is changed by a GenericActivator (a SetValue operation will not cause any activations). Activators will be given a target (the object this Syncer is attached to), but no source. | Activator list |
 
 # RigidbodySyncer <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Sync/RigidbodySyncer.cs)</sub></sub></sup>
-Syncs the position and/or rotation of the object the Syncer is attached to. The host Player always has control over a RigidbodySyncer if `Sync` is enabled. Has a special interact with the shared `Host Only` value: If `Sync` is true and `Host Only` is false, this Syncer will still be handled by the host Player, but TargetActivator teleports from non-host players will be functional. Note that this feature is highly affected by ping - only use it if you know what you are doing!
+Syncs the position and/or rotation of the object the Syncer is attached to. The host Player always has control over a RigidbodySyncer if `Sync` is enabled. However, it has a special interaction with the `Host Only` value: If `Sync` is true and `Host Only` is false, this Syncer will still be handled by the host Player, but TargetActivator teleports from non-host players will be functional. Note that this feature is highly affected by ping - only use it if you know what you are doing!
 
 | Variable | Definition | Type |
 | --- | --- | --- |
 | `Sync Position` | Whether or not to sync the attached object's position. | true or false |
 | `Sync Rotation` | Whether or not to sync the attached object's rotation. | true or false |
-| `Sync Rate` | How many times per second the position and/or rotation should be synced (minimum value of 1, maximum of 12). Lower values will result in less frequent syncing and more choppy motion, but will significantly reduce the network load per Syncer. This is desirable if there will be a large amount RigidbodySyncers in the map. | true or false |
+| `Sync Rate` | How many times per second the position and/or rotation should be synced (minimum value of 1, maximum of 12). Lower values will result in less frequent syncing and more choppy motion, but will significantly reduce the network load per Syncer. This is desirable if there will be a large amount of RigidbodySyncers in the map. | true or false |
