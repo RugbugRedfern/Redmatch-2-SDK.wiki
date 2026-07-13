@@ -19,7 +19,7 @@ Holds information on a specific match setting to be overridden.
 
 | Variable | Definition | Type |
 | --- | --- | --- |
-| `Setting` | The match setting to be overridden. Each setting is elaborated on below. | Possible values: Time, TeamSpawns, GrappleGear, Night, DamageMultiplier, SpeedMultiplier, JumpMultiplier, StartingAmmoMultiplier, MagazineSizeMultiplier, UpgradeCabinets, RifleDamage, ShotgunDamage, SniperDamage, PlayerSize, Gravity,  MeleeDamage, TeamCount, RevolverDamage, Infection_SurvivorGrappleGear, Infection_InfectedBonusHealth, AllowSpectating, SMGDamage, DoubleBarrelDamage, KnockbackMultiplier |
+| `Setting` | The match setting to be overridden. Each setting is elaborated on below. | Possible values: Time, TeamSpawns, GrappleGear, Night, DamageMultiplier, SpeedMultiplier, JumpMultiplier, StartingAmmoMultiplier, MagazineSizeMultiplier, UpgradeCabinets, RifleDamage, ShotgunDamage, SniperDamage, PlayerSize, Gravity,  MeleeDamage, TeamCount, RevolverDamage, Infection_SurvivorGrappleGear, Infection_InfectedBonusHealth, AllowSpectating, SMGDamage, DoubleBarrelDamage, KnockbackMultiplier, InfiniteAmmo |
 | `Value` | The value to be used for the given `Setting`. | text value |
 
 `Setting` values are each of different types (usually a True or False, integer, or decimal number).
@@ -37,8 +37,9 @@ These values are shown below, and organised together for convenience:
 | `Damage Multiplier` | How much all weapon and melee damage should be multiplied by. | 1 | 0.25 | 10 | decimal value |
 | `Speed Multiplier` | How much the player's speed should be multiplied by. | 1 | 0.25 | 4 | decimal value |
 | `Jump Multiplier` | How much the player's jump force should be multiplied by. | 1 | 0.25 | 4 | decimal value |
-| `Starting Ammo Multiplier` | How much the player's starting ammo should by multiplied by. Only applies if the 'Infinite Ammo' match setting is disabled. | 2 | 0 | 2 | decimal value |
-| `Magazine Size Multiplier` | How much the player's magazine size should by multiplied by. | 1 | 0.1 | 5 | decimal value |
+| `Infinite Ammo` | Whether or not weapons should have infinite ammo. | True | | | True or False |
+| `Starting Ammo Multiplier` | How much each weapon's starting ammo should by multiplied by. Only applies if the 'Infinite Ammo' match setting is disabled. | 2 | 0 | 2 | decimal value |
+| `Magazine Size Multiplier` | How much each weapon's magazine size should by multiplied by. | 1 | 0.1 | 5 | decimal value |
 | `Upgrade Cabinets` | Whether or not upgrade cabinets should be functional. | True | | | True or False |
 | `Rifle Damage` | How much base damage the Rifle should deal. | 30 | 0 | 200 | integer |
 | `Shotgun Damage` | How much base damage the Shotgun should deal. | 150 | 0 | 800 | integer |
