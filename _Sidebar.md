@@ -1,5 +1,5 @@
   * [[Home|Home]]
-  * [[Rules and Guidelines|Mapping-Rules-and-Guidelines]]
+  * [[Rules|Mapping-Rules]]
   * [[Introduction|Introduction]]
     * [[Initial SDK Setup|Introduction#initial-sdk-setup]]
     * [[Creating your own Map|Introduction#creating-your-own-map]]
