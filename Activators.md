@@ -90,8 +90,8 @@ Each calculation type runs a specific operation, and they come in several differ
 | | `Multiply` | Outputs first multiplied by second. |
 | | `Divide` | Outputs first divided by second, rounded towards zero. |
 | | `Exponent` | Outputs first to the power of second (e.g. first = 10, second = 2, output = 100) |
-| | `Root` | Outputs first to the root of second, rounded to the nearest whole number (e.g. first = 16, second = 2, output = 4) |
-| | `Remainder` | Outputs the remainder of first divided by second, rounded to the nearest whole number. The exact functionality is shown on the [Microsoft Docs](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/arithmetic-operators#integer-remainder). |
+| | `Root` | Outputs first to the root of second, rounded to the nearest integer (e.g. first = 16, second = 2, output = 4) |
+| | `Remainder` | Outputs the remainder of first divided by second, rounded to the nearest integer. The exact functionality is shown on the [Microsoft Docs](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/arithmetic-operators#integer-remainder). |
 | Comparisons | `LowestValue` | Outputs the lowest value. |
 | | `HighestValue` | Outputs the highest value. |
 | Random | `RandomRange` | Outputs a random value within the range of first and second (e.g. first = 0, second = 5, this can return anywhere from 0 to 5) |
