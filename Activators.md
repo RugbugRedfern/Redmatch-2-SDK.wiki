@@ -5,9 +5,10 @@ If these checks pass, the Activator moves on to performing actions specific to t
 
 Activators have **targets** and **sources**. The target is the GameObject that caused the original trigger event (e.g. any object entering a StayTrigger). The source is the Player that the trigger event comes from (e.g. the Player that triggered an InputTrigger).
 
-There are 4 types of Activators: GenericActivator, TargetActivator, MathActivator, and HostActivator. They share some basic functionality (namely the logic checks), but perform vastly different actions.
+There are 4 types of Activators: GenericActivator, TargetActivator, MathActivator, and HostActivator.
 
 # Shared variables and logic
+All activators share some basic functionality in the form of several conditional logic checks, but otherwise function very differently from each other.
 
 | Variable | Definition | Type |
 | --- | --- | --- |
@@ -44,7 +45,7 @@ Some triggers (e.g. the DamageableTrigger) may pass on extra info (in this case,
 | `IntSyncer Actions` | The list of IntSyncer actions to be performed. | [IntSyncerActionData](#intsynceractiondata) list |
 
 > [!NOTE]
-> GenericActivators will pass on info to any other Activators it will activate. This info only includes the target and any extra data, but does not include the source, which may cause unexpected behaviour with some conditional logic.
+> GenericActivators will pass on info to any other Activators it will activate. This info includes the target and any extra data, but does not include the source, which may cause unexpected behaviour with some conditional logic.
 
 # Target Activator <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Activators/TargetActivator.cs)</sub></sub></sup>
 This Activator specifically acts on a given target. It can be set to Dynamic mode to use the Activator target, or Preset mode to use a specific object.
