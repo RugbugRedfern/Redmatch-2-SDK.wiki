@@ -127,7 +127,7 @@ Used by all Activators for conditional logic, as well as the MathActivator for c
 | `Constant Int` | The integer value to use, if `Source Type` is Constant. | integer (-2,147,483,648 to 2,147,483,647) |
 | `Int Syncer` | The IntSyncer to use, if `Source Type` is IntSyncer. | IntSyncer |
 | `Health Syncer` | The HealthSyncer to use, if `Source Type` is HealthSyncer. | HealthSyncer |
-| `Room Info` | The type of room info value to use, if `Source Type` is RoomInfo. | Possible values: CurrentPlayerCount, MaxPlayerCount, CurrentTime, TotalTime, TeamCount, IsTeamMode, IsDeathmatch, IsKOTH, IsTDM, IsOITC, IsInfection |
+| `Room Info` | The type of room info value to use, if `Source Type` is RoomInfo. If using certain types (e.g. `IsKOTH`), this will give a value of 1 if that gamemode is currently active, or a value of 0 if the gamemode is not active. | Possible values: CurrentPlayerCount, MaxPlayerCount, CurrentTime, TotalTime, TeamCount, IsTeamMode, IsDeathmatch, IsKOTH, IsTDM, IsOITC, IsInfection |
 | `Trigger Source Type` | The type of Activator / trigger source info value to use, if `Source Type` is FromTriggerSource. Note that TruncatedSteamID gives a value that is related to the player's SteamID, and is constant for each player, but does not visually / numerically resemble the SteamID. | Possible values: Kills, Deaths, Points, TruncatedSteamID |
 
 # Action Data
