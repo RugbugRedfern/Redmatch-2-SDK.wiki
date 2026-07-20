@@ -12,9 +12,8 @@ All activators share some basic functionality in the form of several conditional
 
 | Variable | Definition | Type |
 | --- | --- | --- |
-| `Conditional Logic Type` | The type of conditional logic check to run before executing any actions. If the logic check does not pass, the rest of the Activator's logic will not run. | Possible values: NoRequirement, LessThan, LessThanOrEqualTo, EqualTo, MoreThanOrEqualTo, MoreThan, NotEqualTo |
-| `First Value` | The first value to be used, if conditional logic is running. | [ValueSource](#valuesource) |
-| `Second Value` | The second value to be used, if conditional logic is running. | [ValueSource](#valuesource) |
+| `Evaluation` | How to evaluate the conditional logic checks. `PassIfAnyAreTrue` will pass if at least one check is true, while `PassIfAllAreTrue` will only pass if every check is true. If there are no checks, this setting has no effect. | Possible values: PassIfAnyAreTrue, PassIfAllAreTrue |
+| `Conditional Logic Checks` | The list of conditional logic checks to run before executing any actions. If the checks do not pass based on `Evaluation`, the rest of the Activator's logic will not run. | [ConditionalLogicCheck](#conditionallogiccheck) list |
 | `Player Filter` | The type of player filter to be used. Use NonPlayerOnly to only allow objects to activate this Activator; otherwise, use the corresponding type of player filter you want.<br><br>If the object / player does not match the filter, the rest of the Activator's logic will not run. | Possible values: NoFilter, NonPlayerOnly, PlayerOnly, LocalPlayerOnly, HostPlayerOnly |
 | `Player Team Requirement Type` | The type of team requirement check to be used. Note that if the activator source is not given, the team requirement check will be ignored, and the rest of the Activator's logic will run as normal. | Possible values: NoRequirement, SpecificTeam, AnyTeamExcept |
 | `Required Team` | The team to be used, if a team requirement check is running. | Possible values: Red, Blue, Yellow, Green, Infected, Survivor |
@@ -23,6 +22,16 @@ All activators share some basic functionality in the form of several conditional
 | `Required Stat` | The value for a player stat to be checked against, if a stat requirement check is running. | integer (-2,147,483,648 to 2,147,483,647) |
 | `Action Delay` | The delay before the Activator's logic will be run. Note that all logic checks are performed only once when the Activator is activated, and will not be re-checked after the delay. | decimal value |
 | `cooldown` | The minimum time before the activator can run again. Note that this is the cooldown between **any** activation, including ones where the Activator's logic did not run due to failing a logic check. | decimal value |
+
+## ConditionalLogicCheck
+Contains info on a conditional logic check, including the two values to compare and the type of comparison to use.
+
+| Variable | Definition | Type |
+| --- | --- | --- |
+| `Conditional Logic Type` | The type of comparison to run between `First Value` and `Second Value`. | Possible values: LessThan, LessThanOrEqualTo, EqualTo, MoreThanOrEqualTo, MoreThan, NotEqualTo |
+| `First Value` | The first value to be used, if conditional logic is running. | [ValueSource](#valuesource) |
+| `Second Value` | The second value to be used, if conditional logic is running. | [ValueSource](#valuesource) |
+
 > [!NOTE]
 > When an Activator is disabled, it will still run as normal, unless `Action Delay` is greater than zero. If it gets re-enabled, all delayed activations will happen at their designated time - i.e., if it is re-enabled after more than `Action Delay` seconds, all delayed activations will trigger at once.
 
