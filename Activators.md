@@ -21,7 +21,7 @@ All activators share some basic functionality in the form of several conditional
 | `Player Stat` | The stat to be used, if a stat requirement check is running. | Possible values: Kills, Deaths, Points |
 | `Required Stat` | The value for a player stat to be checked against, if a stat requirement check is running. | integer (-2,147,483,648 to 2,147,483,647) |
 | `Action Delay` | The delay before the Activator's logic will be run. Note that all logic checks are performed only once when the Activator is activated, and will not be re-checked after the delay. | decimal value |
-| `cooldown` | The minimum time before the activator can run again. Note that this is the cooldown between **any** activation, including ones where the Activator's logic did not run due to failing a logic check. | decimal value |
+| `Cooldown` | The minimum time before the activator can run again. Note that this is the cooldown between **any** activation, including ones where the Activator's logic did not run due to failing a logic check. | decimal value |
 
 ## ConditionalLogicCheck
 Contains info on a conditional logic check, including the two values to compare and the type of comparison to use.
@@ -44,7 +44,7 @@ Some triggers (e.g. the DamageableTrigger) may pass on extra info (in this case,
 | --- | --- | --- |
 | `Authority Requirement` | The required authority of the player running the logic. Acts as a logic check that is performed after all other logic checks. | Possible values: OnlyHost, OnlyLocalPlayer, Everyone |
 | `Objects To Enable` | The list of objects to be enabled. | GameObjectSyncer list |
-| `objectsToDisable` | The list of objects to be disabled. | GameObjectSyncer list |
+| `Objects To Disable` | The list of objects to be disabled. | GameObjectSyncer list |
 | `Random Object To Enable` | The list of objects that may be enabled. When logic is running, a random object from this list will be enabled. | GameObjectSyncer list |
 | `Random Object To Disable` | The list of objects that may be disabled. When logic is running, a random object from this list will be disabled. | GameObjectSyncer list |
 | `Random Activator To Trigger` | The list of Activators that may be activated. When logic is running, a random Activator from this list will be activated. | Activator list |
