@@ -112,7 +112,7 @@ Each calculation type runs a specific operation, and they come in several differ
 | | `BooleanNOR` | Boolean NOT OR operation. If first or second are true, output false. Otherwise, output true. |
 | | `BooleanXNOR` | Boolean EXCLUSIVE NOT OR operation. If only first is true, or only second is true, output false. Otherwise, output true. |
 
-# HostActivator <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Activators/HostActivator.cs)</sub></sub></sup>
+# Host Activator <sup><sub><sub>[C# Source](https://github.com/RugbugRedfern/Redmatch-2-SDK/blob/main/Assets/Redmatch%202%20Custom%20Map%20SDK/Toolkit/Scripts/Activators/HostActivator.cs)</sub></sub></sup>
 This Activator runs special logic that can only be executed by the host Player, and currently only includes custom win logic.
 If the HostActivator is running on a non-Host Player's game, nothing will happen.
 | Variable | Definition | Type |
